@@ -1,0 +1,25 @@
+<a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="logo" href="/">
+        <span class="logo-mark" aria-hidden="true">P</span>
+        <span class="logo-text">Platinum<small>Tile &amp; Stone</small></span>
+        <span class="visually-hidden"> home page</span>
+      </a>
+      <!-- [CONFIRM] Logo: placeholder wordmark until Myles sends a transparent SVG/PNG logo -->
+      <nav class="nav-panel" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+      {{navLinks}}
+        </ul>
+        <div class="nav-panel-actions">
+          <a class="btn btn-primary btn-block" href="{{estimateHref}}" data-close-menu>Request a Free Estimate</a>
+          <a class="btn btn-secondary btn-block" href="{{phoneHref}}">{{icon.phone}} Call {{phone}}</a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="{{phoneHref}}">{{icon.phone}}<span class="visually-hidden">Call </span><span class="phone-text">{{phone}}</span></a>
+        <a class="btn btn-primary header-cta" href="{{estimateHref}}">Free Estimate</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="visually-hidden">Menu</span></button>
+      </div>
+    </div>
+  </header>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>Tile Installer in Kenosha &amp; Racine County | Platinum Tile &amp; Stone</title>
+  <meta name="description" content="{{description}}">
+  <meta property="og:title" content="Tile Installer in Kenosha &amp; Racine County | Platinum Tile &amp; Stone">
+  <meta property="og:description" content="{{description}}">
+  <link rel="preload" as="image" type="image/webp" href="/img/frameless-walk-in-shower-pleasant-prairie-800w.webp"
+        imagesrcset="/img/frameless-walk-in-shower-pleasant-prairie-480w.webp 480w, /img/frameless-walk-in-shower-pleasant-prairie-800w.webp 800w, /img/frameless-walk-in-shower-pleasant-prairie-1200w.webp 1200w"
+        imagesizes="100vw" fetchpriority="high">
+  {{businessJsonLd}}
+  {{homeFaqJsonLd}}
+</head>
+<body class="page-home has-action-bar">
+  <!-- @include partials/header.html -->
+
+  <main id="main">
+    <!-- 2. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="/img/frameless-walk-in-shower-pleasant-prairie-800w.webp"
+             srcset="/img/frameless-walk-in-shower-pleasant-prairie-480w.webp 480w, /img/frameless-walk-in-shower-pleasant-prairie-800w.webp 800w, /img/frameless-walk-in-shower-pleasant-prairie-1200w.webp 1200w"
+             sizes="100vw" width="1200" height="1600" fetchpriority="high"
+             alt="Walk-in shower with large-format grey porcelain walls, a marble mosaic floor and frameless glass, installed by Platinum Tile & Stone">
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Kenosha &amp; Racine County Tile Contractor</p>
+          <h1 id="hero-title">Custom Tile &amp; Stone, Installed Right.</h1>
+          <p class="lead">Showers, backsplashes and floors built by a local craftsman who sweats the details, from waterproofing to the last grout line.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#estimate">Request a Free Estimate</a>
+            <a class="btn btn-secondary" href="{{phoneHref}}">{{icon.phone}} Call {{phone}}</a>
+            <a class="btn btn-light" href="{{phoneHref}}">{{icon.phone}} Call {{phone}}</a>
+          </div>
+          <ul class="micro-trust">{{microTrust}}</ul>
+        </div>
+        <!-- @include partials/estimate-form-short.html -->
+      </div>
+    </section>
+
+    <!-- 3. Trust strip -->
+    <section class="trust-strip" aria-label="Where to find us">
+      <div class="container">
+        <ul class="trust-list">
+          <li class="trust-label">Find us on</li>
+        {{trustBadges}}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Meet Myles -->
+    <!-- @include partials/owner.html -->
+
+    <!-- 5. Services -->
+    <section class="section section-alt" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2 id="services-title">Tile work for every room</h2>
+          <p>From a full shower rebuild to a weekend backsplash, every job gets the same prep and the same attention to layout.</p>
+        </div>
+        <ul class="grid grid-3" role="list">
+        {{serviceCards}}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Why Platinum -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why Platinum</p>
+          <h2 id="why-title">The work you see starts with the work you don't</h2>
+        </div>
+        <ul class="grid grid-3" role="list">
+          <li class="value-card">
+            <div class="value-icon">{{icon.layers}}</div>
+            <h3>Prep you never see</h3>
+            <!-- [CONFIRM] waterproofing, leveling and 24-hour flood testing on every shower -->
+            <p>Walls get flattened, floors get leveled, and every shower pan is waterproofed and flood-tested before tile goes on. It's the part that decides whether a shower lasts.</p>
+          </li>
+          <li class="value-card">
+            <div class="value-icon">{{icon.home}}</div>
+            <h3>A clean, respected home</h3>
+            <!-- [CONFIRM] dust control, daily cleanup and floor protection -->
+            <p>We protect floors, contain dust and clean up at the end of every day. You're living in your home while we work, and we don't forget it.</p>
+          </li>
+          <li class="value-card">
+            <div class="value-icon">{{icon.chat}}</div>
+            <h3>Straight answers</h3>
+            <!-- [CONFIRM] written estimates, real timelines, no surprise charges -->
+            <p>You get a clear written estimate and a realistic timeline. If something behind the wall changes the plan, you hear about it before it changes the price.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Featured projects -->
+    <section class="section section-alt" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Recent work</p>
+          <h2 id="projects-title">Featured projects</h2>
+          <p>Real Platinum jobs from around Kenosha and Racine County. Tap any photo to see it larger.</p>
+          <!-- [CONFIRM] town and project type for each photo -->
+        </div>
+        <ul class="gallery-grid" data-gallery>
+        {{featuredProjects}}
+        </ul>
+        <div class="section-foot">
+          <a class="btn btn-secondary" href="/gallery/">See the full gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Process -->
+    <section class="section" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="process-title">Our process, start to finish</h2>
+        </div>
+        <!-- [CONFIRM] five-step process, especially the dry-lay walkthrough -->
+        <ol class="process" role="list">
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">1</span>
+            <h3>Free consultation</h3>
+            <p>We walk the space with you and talk through goals, timing and budget.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">2</span>
+            <h3>Design &amp; materials</h3>
+            <p>Tile, layout, pattern and trim, chosen together, with a written estimate.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">3</span>
+            <h3>Dry-lay walkthrough</h3>
+            <p>You see the layout and where the cuts land before anything is set.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">4</span>
+            <h3>Installation</h3>
+            <p>Prep, waterproofing, flood test, then tile is set and grouted.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-num" aria-hidden="true">5</span>
+            <h3>Final walkthrough</h3>
+            <p>Sealing, cleanup and care instructions, and we check every detail with you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 9. Testimonials (renders only with real reviews and showReviews) -->
+    {{testimonialsSection}}
+
+    <!-- 10. Sister band -->
+    <!-- @include partials/sister-band.html -->
+
+    <!-- 11. FAQ -->
+    <section class="section section-alt" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Questions</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+        {{homeFaqs}}
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Closing CTA + service area -->
+    <!-- @include partials/cta.html -->
+  </main>
+
+  <!-- @include partials/footer.html -->
+  <script src="/js/form.js" defer></script>
+  <script src="/js/gallery.js" defer></script>
+</body>
+</html>

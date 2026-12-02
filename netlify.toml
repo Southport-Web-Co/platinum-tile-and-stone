@@ -1,0 +1,60 @@
+[build]
+  command = "node build.js"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# --- Redirects -------------------------------------------------------------
+# www -> apex: enable once the domain is bought and attached in Netlify.
+# [[redirects]]
+#   from = "https://www.platinumtileandstone.com/*"
+#   to = "https://platinumtileandstone.com/:splat"
+#   status = 301
+#   force = true
+
+# Old Next.js routes. /services, /gallery, /about, /blog, /contact and the three
+# /blog/<slug> posts keep the same paths, so only the old service anchors need mapping.
+[[redirects]]
+  from = "/services/bathroom-remodeling"
+  to = "/services/showers-and-bathrooms/"
+  status = 301
+[[redirects]]
+  from = "/services/custom-tile-work"
+  to = "/services/"
+  status = 301
+[[redirects]]
+  from = "/services/natural-stone-and-porcelain"
+  to = "/services/natural-stone/"
+  status = 301
+[[redirects]]
+  from = "/services/custom-solutions"
+  to = "/services/fireplaces-and-feature-walls/"
+  status = 301
+
+# Short link Myles can text customers. Point it at the Google review link once
+# the Google Business Profile exists (also set socials.googleReview in site.js).
+[[redirects]]
+  from = "/review"
+  to = "/contact/"
+  status = 302
+
+# --- Headers ---------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

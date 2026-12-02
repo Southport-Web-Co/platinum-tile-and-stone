@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>Thanks, we got your request | Platinum Tile &amp; Stone</title>
+  <meta name="description" content="Your estimate request was sent to Platinum Tile &amp; Stone.">
+  <meta name="robots" content="noindex">
+</head>
+<body class="has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="success-mark">{{icon.check}}</div>
+        <p class="eyebrow">Request received</p>
+        <h1>Thanks, we got your request.</h1>
+        <p class="lead">{{ownerFirstName}} typically responds within {{responseTime}}. If your project is time-sensitive, call or text and we'll pick it up from there.</p>
+        <!-- [CONFIRM] response time -->
+        <div class="btn-row">
+          <a class="btn btn-primary" href="{{phoneHref}}">{{icon.phone}} Call {{phone}}</a>
+          <a class="btn btn-secondary" href="/gallery/">Browse the gallery</a>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2 class="h3-size">While you wait</h2>
+        <ul class="link-cards" role="list">
+          <li><a href="/gallery/">See recent projects {{icon.arrow}}</a></li>
+          <li><a href="/services/">Explore our services {{icon.arrow}}</a></li>
+          <li><a href="{{sisterHref}}"{{sisterPlaceholder}}>Water damage? {{sisterName}} {{icon.arrow}}</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <!-- @include partials/footer.html -->
+</body>
+</html>

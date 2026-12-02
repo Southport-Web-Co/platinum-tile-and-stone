@@ -1,0 +1,37 @@
+<div class="form-card" id="estimate">
+        <h2 class="form-title">Request a free estimate</h2>
+        <p class="form-sub">Four quick questions. Myles will call or text you back.</p>
+        <form name="estimate-quick" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company" data-estimate-form>
+          <input type="hidden" name="form-name" value="estimate-quick">
+          <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="q-name">Name</label>
+              <input id="q-name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" id="q-name-error">Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone</label>
+              <input id="q-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <p class="field-error" id="q-phone-error">Please enter a phone number we can reach you at.</p>
+            </div>
+            <div class="field">
+              <label for="q-project">Project type</label>
+              <select id="q-project" name="project-type">
+                <option value="">Choose one</option>
+                {{projectTypeOptions}}
+              </select>
+            </div>
+            <div class="field">
+              <label for="q-town">Town</label>
+              <select id="q-town" name="town">
+                <option value="">Choose one</option>
+                {{townOptions}}
+              </select>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit" data-submit>Request My Free Estimate</button>
+            <p class="form-status" role="status" aria-live="polite" data-status></p>
+          </div>
+          <p class="form-note">Prefer to talk? <a href="{{phoneHref}}">Call {{phone}}</a></p>
+        </form>
+      </div>

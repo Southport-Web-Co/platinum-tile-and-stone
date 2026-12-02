@@ -1,0 +1,47 @@
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="/">
+            <span class="logo-mark" aria-hidden="true">P</span>
+            <span class="logo-text">Platinum<small>Tile &amp; Stone</small></span>
+            <span class="visually-hidden"> home page</span>
+          </a>
+          <p class="footer-desc">{{shortDescription}}</p>
+          <ul class="footer-contact">
+            <li><a href="{{phoneHref}}">{{icon.phone}} {{phone}}</a></li>
+            <li><a href="mailto:{{email}}">{{email}}</a></li>
+          </ul>
+          <p class="footer-licensed">{{icon.check}} {{licenseText}}</p>
+        </div>
+        <div class="footer-col">
+          <h2>Services</h2>
+          <ul>{{serviceLinks}}</ul>
+        </div>
+        <div class="footer-col">
+          <h2>Service areas</h2>
+          <ul>{{townLinks}}</ul>
+        </div>
+        <div class="footer-col">
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/gallery/">Gallery</a></li>
+            <li><a href="/about/">About Myles</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+          <h2 class="footer-subhead">Find us on</h2>
+          <ul>{{footerSocials}}</ul>
+        </div>
+      </div>
+      <p class="footer-sister">Sister company: <a href="{{sisterHref}}"{{sisterPlaceholder}}>{{sisterName}}</a> <!-- [CONFIRM] sister-company URL --></p>
+      <div class="footer-bottom">
+        <p>&copy; {{year}} {{legalName}}. All rights reserved.</p>
+        <ul>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="{{builtByUrl}}" rel="noopener">Site by {{builtByName}}</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  {{actionBar}}

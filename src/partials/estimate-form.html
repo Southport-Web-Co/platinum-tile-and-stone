@@ -1,0 +1,69 @@
+<div class="form-card" id="estimate">
+        <h2 class="form-title">Request a free estimate</h2>
+        <p class="form-sub">Tell us about your project. Photos help us give you a better first answer.</p>
+        <form name="estimate" method="POST" action="/thanks/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="company" data-estimate-form>
+          <input type="hidden" name="form-name" value="estimate">
+          <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
+          <div class="form-grid two-col">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" id="f-name-error">Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+              <p class="field-error" id="f-phone-error">Please enter a phone number we can reach you at.</p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email <span class="opt">(optional)</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+              <p class="field-error" id="f-email-error">That email address doesn't look right.</p>
+            </div>
+            <div class="field">
+              <label for="f-town">Town</label>
+              <select id="f-town" name="town">
+                <option value="">Choose one</option>
+                {{townOptions}}
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-project">Project type</label>
+              <select id="f-project" name="project-type">
+                <option value="">Choose one</option>
+                {{projectTypeOptions}}
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-timeline">Timeline</label>
+              <select id="f-timeline" name="timeline">
+                <option value="">Choose one</option>
+                {{timelineOptions}}
+              </select>
+            </div>
+            <div class="field span-2">
+              <label for="f-message">About your project <span class="opt">(optional)</span></label>
+              <textarea id="f-message" name="message" rows="4" placeholder="Room, rough size, tile you have in mind, anything we should know"></textarea>
+            </div>
+            <div class="field span-2">
+              <label for="f-photos">Photos of the space <span class="opt">(optional)</span></label>
+              <input id="f-photos" name="photos" type="file" accept="image/*" multiple aria-describedby="f-photos-hint">
+              <p class="hint" id="f-photos-hint">Up to 8 MB total.</p>
+              <p class="field-error" id="f-photos-error">Those photos are over 8 MB together. Try fewer or smaller photos.</p>
+            </div>
+            <fieldset class="field span-2">
+              <legend>Best way to reach you</legend>
+              <div class="radio-row">
+                <label><input type="radio" name="contact-method" value="Call" checked> Call</label>
+                <label><input type="radio" name="contact-method" value="Text"> Text</label>
+                <label><input type="radio" name="contact-method" value="Email"> Email</label>
+              </div>
+            </fieldset>
+            <div class="span-2">
+              <button class="btn btn-primary btn-block" type="submit" data-submit>Request My Free Estimate</button>
+              <p class="form-status" role="status" aria-live="polite" data-status></p>
+            </div>
+          </div>
+          <p class="form-note">Prefer to talk? <a href="{{phoneHref}}">Call {{phone}}</a></p>
+        </form>
+      </div>
