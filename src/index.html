@@ -68,34 +68,7 @@
     </section>
 
     <!-- 6. Why Platinum -->
-    <section class="section" aria-labelledby="why-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Why Platinum</p>
-          <h2 id="why-title">The work you see starts with the work you don't</h2>
-        </div>
-        <ul class="grid grid-3" role="list">
-          <li class="value-card">
-            <div class="value-icon">{{icon.layers}}</div>
-            <h3>Prep you never see</h3>
-            <!-- [CONFIRM] waterproofing, leveling and 24-hour flood testing on every shower -->
-            <p>Walls get flattened, floors get leveled, and every shower pan is waterproofed and flood-tested before tile goes on. It's the part that decides whether a shower lasts.</p>
-          </li>
-          <li class="value-card">
-            <div class="value-icon">{{icon.home}}</div>
-            <h3>A clean, respected home</h3>
-            <!-- [CONFIRM] dust control, daily cleanup and floor protection -->
-            <p>We protect floors, contain dust and clean up at the end of every day. You're living in your home while we work, and we don't forget it.</p>
-          </li>
-          <li class="value-card">
-            <div class="value-icon">{{icon.chat}}</div>
-            <h3>Straight answers</h3>
-            <!-- [CONFIRM] written estimates, real timelines, no surprise charges -->
-            <p>You get a clear written estimate and a realistic timeline. If something behind the wall changes the plan, you hear about it before it changes the price.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
+    <!-- @include partials/values.html -->
 
     <!-- 7. Featured projects -->
     <section class="section section-alt" aria-labelledby="projects-title">
@@ -116,42 +89,7 @@
     </section>
 
     <!-- 8. Process -->
-    <section class="section" aria-labelledby="process-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">How it works</p>
-          <h2 id="process-title">Our process, start to finish</h2>
-        </div>
-        <!-- [CONFIRM] five-step process, especially the dry-lay walkthrough -->
-        <ol class="process" role="list">
-          <li class="process-step">
-            <span class="process-num" aria-hidden="true">1</span>
-            <h3>Free consultation</h3>
-            <p>We walk the space with you and talk through goals, timing and budget.</p>
-          </li>
-          <li class="process-step">
-            <span class="process-num" aria-hidden="true">2</span>
-            <h3>Design &amp; materials</h3>
-            <p>Tile, layout, pattern and trim, chosen together, with a written estimate.</p>
-          </li>
-          <li class="process-step">
-            <span class="process-num" aria-hidden="true">3</span>
-            <h3>Dry-lay walkthrough</h3>
-            <p>You see the layout and where the cuts land before anything is set.</p>
-          </li>
-          <li class="process-step">
-            <span class="process-num" aria-hidden="true">4</span>
-            <h3>Installation</h3>
-            <p>Prep, waterproofing, flood test, then tile is set and grouted.</p>
-          </li>
-          <li class="process-step">
-            <span class="process-num" aria-hidden="true">5</span>
-            <h3>Final walkthrough</h3>
-            <p>Sealing, cleanup and care instructions, and we check every detail with you.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
+    <!-- @include partials/process.html -->
 
     <!-- 9. Testimonials (renders only with real reviews and showReviews) -->
     {{testimonialsSection}}

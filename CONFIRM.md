@@ -44,3 +44,37 @@ Google wants the name, phone and web address to match exactly everywhere. A sear
 - [ ] **Logo file**: transparent SVG or large PNG. The header uses a placeholder wordmark.
 - [ ] **Reviews**: 3–6 real reviews with permission. The Google reviews are a good source. Add them to `site.reviews` and set `flags.showReviews = true`.
 - [ ] **Flyer services**: does "Custom Solutions" (backlit niches, feature details) need its own name on the site?
+
+## New pages: claims to confirm with Myles
+These came with the service, town, about, contact and blog pages. Each is marked `<!-- [CONFIRM] -->` in the built HTML.
+- [ ] **Full remodels**: how plumbing, electrical, vanity and fixture work is handled. The copy says we "coordinate" those trades so the project runs on one schedule.
+- [ ] **Electrician**: a licensed electrician connects heated floors and wires lit niches, and we coordinate. Confirm that's how he works.
+- [ ] **Installation methods** on the service pages:
+  - uncoupling membranes under floors
+  - testing floor heat before tile goes on
+  - mitered corners on feature walls
+  - white mortar under light marble
+  - sealing stone before grouting
+- [ ] **Backsplash timeline**: "set on one day, grouted the next."
+- [ ] **Warranty**: the FAQ says terms are written into every estimate. Delete the FAQ if there's no warranty.
+- [ ] **Free in-home visit and written estimate**: stated on the contact page and in the estimate section on every service and town page.
+- [ ] **About page credentials**:
+  - Wisconsin LLC based in Kenosha
+  - proof of insurance available before work starts
+  - BBB listing (whether it's accredited or just listed)
+- [ ] **About page story**: a draft in his voice, about 330 words. It should be replaced with his answers to the five owner-story prompts.
+- [ ] **Town pages**: read each one for anything that doesn't match his experience. They describe local housing and the projects that come up there, and use phrases like "one of our most common projects."
+- [ ] **Blog prices**: the bathroom-remodel cost post (ported from the old site) gives rough ranges such as "low five figures" and "mid five figures." He has to confirm them or they come out. A "fifteen years" claim in the shower-tile post was removed.
+- [ ] **Privacy page**: a plain-language draft for him to review before launch.
+
+## Photos still missing
+- [ ] **Towns with no photos yet**: Bristol, Paddock Lake, Salem Lakes, Twin Lakes, Sturtevant, Union Grove and Burlington. Their pages show work from nearby towns, and say so.
+- [ ] **Repair or regrout photos**: the repair page shows recent bathrooms instead, and says so.
+- [ ] **More backsplash, floor, fireplace and stone photos**: each gallery category has only one or two right now.
+
+## Launch checklist
+- [ ] Set `prototype: false` in `site.js`. That removes noindex, opens `robots.txt` and hides the Placeholder and Draft tags.
+- [ ] Resolve or remove every `[CONFIRM]` item above.
+- [ ] Submit `https://platinumtileandstone.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+- [ ] Put the website address on the Google Business Profile and every listing.
+

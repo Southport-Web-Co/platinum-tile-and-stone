@@ -2,7 +2,7 @@
 title: "Herringbone vs. chevron: what's the difference, and which costs more"
 date: "2026-05-08"
 category: "Design"
-excerpt: "They look similar in a photo and behave completely differently on a wall. A short guide to picking between them."
+excerpt: "They look similar in a photo and behave completely differently on a wall. How to tell them apart, where each one works, and which costs more."
 ---
 
 People use these two names interchangeably and they aren't the same pattern. The difference matters for both the look and the bill.

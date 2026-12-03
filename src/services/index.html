@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>Tile &amp; Remodeling Services in Kenosha, WI | Platinum Tile &amp; Stone</title>
+  <meta name="description" content="Bathroom remodels, tile showers, backsplashes, floors, fireplaces, natural stone and tile repair in Kenosha and Racine County. Request a free estimate.">
+  <meta property="og:title" content="Tile &amp; Remodeling Services | Platinum Tile &amp; Stone">
+  <meta property="og:description" content="Bathroom remodels, tile showers, backsplashes, floors, fireplaces, natural stone and tile repair in Kenosha and Racine County.">
+</head>
+<body class="page-services has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        {{breadcrumbs}}
+        <p class="eyebrow">Services</p>
+        <h1 id="page-title">Tile, Stone &amp; Remodeling Services in Kenosha &amp; Racine County</h1>
+        <p class="lead">From a full bathroom remodel to a single cracked tile, every job gets the same prep, the same care with the layout, and {{ownerFirstName}} on site.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/contact/">Request a Free Estimate</a>
+          <a class="btn btn-secondary" href="{{phoneHref}}">{{icon.phone}} Call {{phone}}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2 id="services-title">Tile work for every room</h2>
+          <p>Pick a service to see what is included, the materials and options we work with, and answers to common questions.</p>
+        </div>
+        <ul class="grid grid-3" role="list">
+        {{serviceCards}}
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="remodel-title">
+      <div class="container two-col-section">
+        <div>
+          <p class="eyebrow">Bigger projects</p>
+          <h2 id="remodel-title">Full bathroom and kitchen remodels</h2>
+        </div>
+        <div class="prose-block">
+          <p>Tile is the heart of most remodels, so we take on the whole room. On a full bathroom or kitchen remodel we handle demolition, framing repairs, tile, and the finish work, and coordinate the plumbing and electrical so the project runs on one schedule with one point of contact.</p>
+          <!-- [CONFIRM] how plumbing and electrical are handled on full remodels -->
+          <p>Working with a general contractor or designer instead? We are glad to be the tile installer on your project and to work from your drawings, selections and schedule.</p>
+          <a class="text-link" href="/services/showers-and-bathrooms/">Bathroom remodels and showers {{icon.arrow}}</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- @include partials/process.html -->
+
+    <!-- @include partials/sister-band.html -->
+
+    <!-- @include partials/cta.html -->
+  </main>
+  <!-- @include partials/footer.html -->
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>Tile Project Gallery: Kenosha &amp; Racine | Platinum Tile &amp; Stone</title>
+  <meta name="description" content="Photos of real Platinum Tile &amp; Stone projects: showers, bathrooms, backsplashes, floors and stone walls in Kenosha, Racine and Lake Geneva.">
+  <meta property="og:title" content="Project Gallery | Platinum Tile &amp; Stone">
+  <meta property="og:description" content="Photos of real Platinum Tile &amp; Stone projects in Kenosha, Racine and nearby.">
+</head>
+<body class="page-gallery has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        {{breadcrumbs}}
+        <p class="eyebrow">Gallery</p>
+        <h1 id="page-title">Our Tile Work in Kenosha, Racine &amp; Nearby</h1>
+        <p class="lead">Every photo here is a real Platinum Tile &amp; Stone project. Filter by type, and tap any photo to see it larger.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Project photos">
+      <div class="container">
+        <!-- [CONFIRM] town and project type for each photo -->
+        <div class="filter-chips" role="group" aria-label="Filter projects">
+          {{galleryChips}}
+        </div>
+        <ul class="gallery-grid gallery-full" data-gallery>
+        {{galleryAll}}
+        </ul>
+        <p class="gallery-more muted">More projects are on the way. You can also see our work on <a href="{{houzzUrl}}" rel="noopener" target="_blank">Houzz<span class="visually-hidden"> (opens in new tab)</span></a> and <a href="{{facebookUrl}}" rel="noopener" target="_blank">Facebook<span class="visually-hidden"> (opens in new tab)</span></a>.</p>
+      </div>
+    </section>
+
+    <!-- @include partials/cta.html -->
+  </main>
+  <!-- @include partials/footer.html -->
+  <script src="/js/gallery.js" defer></script>
+</body>
+</html>

@@ -15,7 +15,7 @@ The number to look for is the absorption rating. Anything under 0.5% is porcelai
 
 ## Where natural stone still wins
 
-Marble and quartzite in a shower are absolutely doable — we install them regularly — but they need to be sealed before grouting and resealed on a schedule. If nobody in the house is going to think about that again, we'll say so up front and steer toward a porcelain that does a convincing job of the same look.
+Marble and quartzite in a shower are absolutely doable, but they need to be sealed before grouting and resealed on a schedule. If nobody in the house is going to think about that again, we'll say so up front and steer toward a porcelain that does a convincing job of the same look.
 
 Travertine is the one we push back on hardest for shower floors. The natural voids fill with soap and hold water, and the filled ones pop out over time.
 
@@ -25,8 +25,9 @@ There's a practical reason shower pans usually get 2-inch mosaic instead of a bi
 
 ## The part that actually fails
 
-In fifteen years of tearing out other people's showers, the tile is almost never the problem. It's the waterproofing behind it — a pan that wasn't pitched, a membrane that stopped short of the curb, a niche cut into the wall without being flashed.
+When we tear out a failed shower, the tile is almost never the problem. It's the waterproofing behind it — a pan that wasn't pitched, a membrane that stopped short of the curb, a niche cut into the wall without being flashed.
 
+<!-- [CONFIRM] flood test on every shower -->
 That's why we flood-test before setting a single tile. It costs a day and it's the difference between a shower that lasts twenty years and one you rebuild in six.
 
 Thinking through a shower project? [Send us the details](/contact) and we'll walk you through the options for your space.

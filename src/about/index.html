@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>About Myles Pestka | Platinum Tile &amp; Stone, Kenosha WI</title>
+  <meta name="description" content="Meet Myles Pestka, owner of Platinum Tile &amp; Stone in Kenosha. Owner-operated tile and remodeling, with Myles on every job. Request a free estimate.">
+  <meta property="og:title" content="About Myles Pestka | Platinum Tile &amp; Stone">
+  <meta property="og:description" content="Owner-operated tile and remodeling in Kenosha, with Myles on every job.">
+  {{businessJsonLd}}
+</head>
+<body class="page-about has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        {{breadcrumbs}}
+        <p class="eyebrow">About</p>
+        <h1 id="page-title">Meet {{ownerName}}, Owner of Platinum Tile &amp; Stone</h1>
+        <p class="lead">Platinum is owner-operated. When you hire us, {{ownerFirstName}} is the one who walks your space, plans the layout and is on the job until it is done.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="story-title">
+      <div class="container owner">
+        <div class="owner-portrait">
+          {{ownerPortrait}}
+        </div>
+        <div class="owner-copy prose-block">
+          <p class="eyebrow">Our story</p>
+          <h2 id="story-title">Tile done the way I'd want it in my own house</h2>
+          <!-- [CONFIRM] Draft owner story in Myles's voice. Replace with his answers to the five owner-story prompts in the brief: how he got into tile and how long he has done it, what he does that others skip, a project he is proud of, what homeowners should expect, and anything personal (Kenosha roots, family, why he started the company). -->
+          <p>I started Platinum Tile &amp; Stone because I wanted to do the work my way: no shortcuts on the parts you can't see, and no disappearing halfway through a job. {{draftTag}}</p>
+          <p>Most of what makes tile last happens before the first piece goes on. Walls have to be flat. Floors have to be stiff. A shower pan has to slope to the drain, and the waterproofing has to be continuous and tested before it's covered up. None of that shows in the finished photos, and all of it decides whether you're calling someone back in five years.</p>
+          <p>The other half of the job is how it feels to have us in your home. You're living there while we work. So floors get protected, dust stays contained, and the site is cleaned up at the end of the day. When I say I'll be there, I'm there, and if something behind the wall changes the plan, you hear about it from me before it changes the price.</p>
+          <p>I'm at every job myself, with a small crew when the project calls for it. That means the person who gave you the estimate is the person building your shower, and the person you call if you ever have a question about it.</p>
+          <p>We work all over Kenosha and Racine County and out to Lake Geneva, with homeowners and with the designers and builders who bring us in on their projects. If you're planning something, I'd be glad to come take a look.</p>
+          <p class="signoff">— {{ownerName}}<span>{{ownerTitle}}, {{name}}</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- @include partials/values.html -->
+
+    <section class="section section-alt" aria-labelledby="creds-title">
+      <div class="container two-col-section">
+        <div>
+          <p class="eyebrow">Credentials</p>
+          <h2 id="creds-title">The details you should check on any contractor</h2>
+          <p class="muted">Ask any contractor for these before you sign. Here are ours.</p>
+        </div>
+        <ul class="check-list" role="list">
+          <li><strong>{{legalName}}</strong>, a Wisconsin limited liability company based in {{city}}.</li>
+          <li><strong>{{licenseText}}.</strong> Proof of insurance is available before work starts. <!-- [CONFIRM] license and insurance wording, and that a certificate of insurance can be shared --></li>
+          <li><strong>Written estimates.</strong> A clear scope and price before work begins. <!-- [CONFIRM] written estimates --></li>
+          <li>{{ratingLine}}</li>
+          <li><strong>Listed on Houzz, Yelp, Facebook and the BBB,</strong> so you can see our work and what customers say. <!-- [CONFIRM] BBB listing status --></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- @include partials/process.html -->
+
+    {{testimonialsSection}}
+
+    <section class="section section-alt" id="reviews" aria-labelledby="reviews-links-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2 id="reviews-links-title">Read what customers say</h2>
+          <p>We would rather you read reviews where we can't edit them. You'll find them here:</p>
+        </div>
+        <ul class="link-cards" role="list">{{reviewLinks}}</ul>
+      </div>
+    </section>
+
+    <!-- @include partials/sister-band.html -->
+
+    <!-- @include partials/cta.html -->
+  </main>
+  <!-- @include partials/footer.html -->
+</body>
+</html>

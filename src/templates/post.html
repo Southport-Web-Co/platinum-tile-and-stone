@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>{{pageTitle}}</title>
+  <meta name="description" content="{{metaDescription}}">
+  <meta property="og:title" content="{{postTitle}}">
+  <meta property="og:description" content="{{metaDescription}}">
+  {{postJsonLd}}
+</head>
+<body class="page-post has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <article class="post" aria-labelledby="page-title">
+      <header class="page-hero">
+        <div class="container post-container">
+          {{breadcrumbs}}
+          <p class="eyebrow">{{postCategory}}</p>
+          <h1 id="page-title">{{postTitle}}</h1>
+          <p class="post-meta">By {{ownerName}}, {{ownerTitle}} <span aria-hidden="true">·</span> <time datetime="{{postDate}}">{{postDateLabel}}</time> <span aria-hidden="true">·</span> {{readingTime}} min read</p>
+        </div>
+      </header>
+      <div class="section">
+        <div class="container post-container prose">
+          {{postBody}}
+        </div>
+      </div>
+    </article>
+
+    <section class="section section-alt" aria-labelledby="more-title">
+      <div class="container">
+        <h2 id="more-title" class="h3-size">More from the blog</h2>
+        <ul class="grid grid-2 post-grid" role="list">{{morePosts}}</ul>
+      </div>
+    </section>
+
+    <!-- @include partials/cta.html -->
+  </main>
+  <!-- @include partials/footer.html -->
+</body>
+</html>

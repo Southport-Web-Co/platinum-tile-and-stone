@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>{{pageTitle}}</title>
+  <meta name="description" content="{{metaDescription}}">
+  <meta property="og:title" content="{{pageTitle}}">
+  <meta property="og:description" content="{{metaDescription}}">
+  {{serviceJsonLd}}
+  {{faqJsonLd}}
+</head>
+<body class="page-service has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero split-hero" aria-labelledby="page-title">
+      <div class="container split-hero-inner">
+        <div class="split-hero-copy">
+          {{breadcrumbs}}
+          <p class="eyebrow">{{serviceName}}</p>
+          <h1 id="page-title">{{h1}}</h1>
+          {{introHtml}}
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#estimate">Request a Free Estimate</a>
+            <a class="btn btn-secondary" href="{{phoneHref}}">{{icon.phone}} Call {{phone}}</a>
+          </div>
+        </div>
+        <div class="split-hero-media">{{heroImage}}</div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="included-title">
+      <div class="container two-col-section">
+        <div>
+          <p class="eyebrow">What's included</p>
+          <h2 id="included-title">What a typical job includes</h2>
+          <p class="muted">Every estimate spells out exactly what is in the job. On a typical project that means:</p>
+        </div>
+        <div>
+          {{includedConfirm}}
+          <ul class="check-list" role="list">{{includedList}}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="options-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Options and materials</p>
+          <h2 id="options-title">Choosing what goes in</h2>
+          <p>{{optionsIntro}}</p>
+        </div>
+        <ul class="grid grid-2 option-grid" role="list">{{optionsHtml}}</ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How we do it</p>
+          <h2 id="how-title">From walkthrough to cleanup</h2>
+        </div>
+        {{stepsConfirm}}
+        <ol class="process process-4" role="list">{{stepsHtml}}</ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="why-title">
+      <div class="container prose-block">
+        {{whyConfirm}}
+        <h2 id="why-title">{{whyTitle}}</h2>
+        {{whyHtml}}
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Recent work</p>
+          <h2 id="work-title">Projects from around Kenosha and Racine County</h2>
+          {{galleryNote}}
+        </div>
+        <ul class="gallery-grid" data-gallery>{{galleryStrip}}</ul>
+        <div class="section-foot">
+          <a class="btn btn-secondary" href="/gallery/">See the full gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Questions</p>
+          <h2 id="faq-title">{{serviceName}} FAQs</h2>
+        </div>
+        <div class="faq-list">{{faqItems}}</div>
+      </div>
+    </section>
+
+    <section class="section related" aria-labelledby="related-title">
+      <div class="container related-grid">
+        <div>
+          <h2 id="related-title" class="h3-size">Other services</h2>
+          <ul class="link-list" role="list">{{otherServices}}</ul>
+        </div>
+        <div>
+          <h2 class="h3-size">Where we work</h2>
+          <ul class="town-links town-links-left">{{townLinks}}</ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- @include partials/form-section.html -->
+  </main>
+  <!-- @include partials/footer.html -->
+  <script src="/js/form.js" defer></script>
+  <script src="/js/gallery.js" defer></script>
+</body>
+</html>

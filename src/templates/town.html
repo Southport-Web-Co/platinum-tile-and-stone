@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>{{pageTitle}}</title>
+  <meta name="description" content="{{metaDescription}}">
+  <meta property="og:title" content="{{pageTitle}}">
+  <meta property="og:description" content="{{metaDescription}}">
+  {{faqJsonLd}}
+</head>
+<body class="page-town has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        {{breadcrumbs}}
+        <p class="eyebrow">{{county}}, {{townState}}</p>
+        <h1 id="page-title">Tile Installation in {{townName}}, {{townState}}</h1>
+        <p class="lead">{{intro}}</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#estimate">Request a Free Estimate</a>
+          <a class="btn btn-secondary" href="{{phoneHref}}">{{icon.phone}} Call {{phone}}</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="homes-title">
+      <div class="container two-col-section">
+        <div class="prose-block">
+          <p class="eyebrow">Local homes</p>
+          <h2 id="homes-title">Tile work in {{townName}} homes</h2>
+          {{homesHtml}}
+        </div>
+        <aside class="side-card" aria-labelledby="services-side-title">
+          <h2 id="services-side-title" class="h3-size">What we do in {{townName}}</h2>
+          <ul class="link-list" role="list">{{serviceLinksArrow}}</ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Recent work</p>
+          <h2 id="work-title">{{workHeading}}</h2>
+          <p>{{projectsText}}</p>
+          <!-- [CONFIRM] town and project type for each photo -->
+        </div>
+        <ul class="gallery-grid" data-gallery>{{galleryStrip}}</ul>
+        <div class="section-foot">
+          <a class="btn btn-secondary" href="/gallery/">See the full gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Questions</p>
+          <h2 id="faq-title">{{townName}} tile questions</h2>
+        </div>
+        <div class="faq-list">{{faqItems}}</div>
+      </div>
+    </section>
+
+    <section class="section related" aria-labelledby="nearby-title">
+      <div class="container">
+        <h2 id="nearby-title" class="h3-size">Nearby towns we serve</h2>
+        <ul class="town-links town-links-left">{{nearbyLinks}}</ul>
+        <p class="muted related-note"><a href="/service-areas/">See the full service area</a></p>
+      </div>
+    </section>
+
+    <!-- @include partials/form-section.html -->
+  </main>
+  <!-- @include partials/footer.html -->
+  <script src="/js/form.js" defer></script>
+  <script src="/js/gallery.js" defer></script>
+</body>
+</html>

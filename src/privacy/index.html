@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>Privacy Policy | Platinum Tile &amp; Stone</title>
+  <meta name="description" content="How Platinum Tile &amp; Stone handles the information you send through our estimate form, phone and email.">
+</head>
+<body class="page-privacy has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container post-container">
+        {{breadcrumbs}}
+        <p class="eyebrow">Privacy</p>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="lead">Short version: we use what you send us to answer you about your project, and nothing else.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container post-container prose">
+        <!-- [CONFIRM] Plain-language policy drafted for the prototype. Have Myles review it before launch. -->
+        <h2>What we collect</h2>
+        <p>When you fill out an estimate form, we receive what you enter: your name, phone number, and optionally your email, town, project type, timeline, message and photos. When you call, text or email, we receive whatever you choose to share.</p>
+        <h2>How we use it</h2>
+        <p>We use your information only to respond to you, plan and estimate your project, and do the work if you hire us. We do not sell or rent your information, and we do not add you to a mailing list.</p>
+        <h2>Who else handles it</h2>
+        <p>Our website is hosted by Netlify, which also receives and stores form submissions and emails them to us. Your messages and photos are kept in our email and Netlify account. We don't share your information with anyone else unless the law requires it.</p>
+        <h2>Cookies and tracking</h2>
+        <p>This site does not use advertising cookies or third-party tracking. If we add basic, privacy-friendly visitor statistics in the future, we will update this page.</p>
+        <h2>Your choices</h2>
+        <p>If you'd like us to delete the information you sent us, email <a href="mailto:{{email}}">{{email}}</a> or call <a href="{{phoneHref}}">{{phone}}</a> and we'll take care of it.</p>
+        <p class="muted">{{legalName}}, {{city}}, {{state}}. Last updated {{privacyUpdated}}.</p>
+      </div>
+    </section>
+  </main>
+  <!-- @include partials/footer.html -->
+</body>
+</html>

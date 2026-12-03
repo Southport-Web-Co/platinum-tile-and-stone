@@ -143,17 +143,27 @@ const site = {
 
   timelines: ['As soon as possible', 'Within 1–3 months', '3–6 months', 'Just planning / getting prices'],
 
-  // Featured on the homepage. town + type form the caption.
+  // Every project photo. featured: shown on the homepage. category: gallery filter.
+  // services: which service pages show it in their gallery strip.
   // [CONFIRM] town and project type for every photo (carried over from the old site).
+  galleryCategories: [
+    { id: 'showers', label: 'Showers & Baths' },
+    { id: 'backsplashes', label: 'Backsplashes' },
+    { id: 'floors', label: 'Floors' },
+    { id: 'walls', label: 'Fireplaces & Walls' },
+    { id: 'stone', label: 'Natural Stone' },
+  ],
   projects: [
-    { image: 'frameless-walk-in-shower-pleasant-prairie', type: 'Walk-in shower', town: 'Pleasant Prairie', category: 'showers', w: 1200, h: 1600, alt: 'Walk-in shower in large-format grey porcelain with a marble mosaic floor and frameless glass' },
-    { image: 'pebble-floor-walk-in-shower-racine', type: 'Walk-in shower with pebble floor', town: 'Racine', category: 'showers', w: 1200, h: 1595, alt: 'Walk-in shower in travertine-look subway tile with a pebble mosaic floor and a lit niche' },
-    { image: 'marble-look-subway-backsplash-kenosha', type: 'Kitchen backsplash', town: 'Kenosha', category: 'backsplashes', w: 1200, h: 711, alt: 'Grey marble-look subway tile backsplash with under-cabinet lighting' },
-    { image: 'arabesque-accent-tile-bathroom-kenosha', type: 'Bathroom with arabesque band', town: 'Kenosha', category: 'showers', w: 1200, h: 1600, alt: 'Bathroom with a white subway tile shower, arabesque accent band and patterned floor' },
-    { image: 'slate-feature-wall-lake-geneva', type: 'Slate feature wall', town: 'Lake Geneva', category: 'stone', w: 800, h: 1048, alt: 'Two-story slate feature wall set on the diagonal' },
-    { image: 'penny-tile-accent-bathroom-mount-pleasant', type: 'Black hex floor', town: 'Mount Pleasant', category: 'floors', w: 1200, h: 1600, alt: 'Matte black hexagon tile floor with a penny-tile stripe running up the shower wall' },
-    { image: 'wood-look-plank-tile-bathroom-somers', type: 'Wood-look plank bath', town: 'Somers', category: 'showers', w: 1200, h: 1600, alt: 'Bathroom with wood-look plank tile walls, a glass walk-in shower and a double vanity' },
-    { image: 'backlit-stone-niche-kenosha', type: 'Backlit feature niche', town: 'Kenosha', category: 'walls', w: 800, h: 1048, alt: 'Tall backlit niche with a glowing textured panel' },
+    { image: 'frameless-walk-in-shower-pleasant-prairie', type: 'Walk-in shower', town: 'Pleasant Prairie', category: 'showers', services: ['showers-and-bathrooms', 'tile-flooring'], featured: true, w: 1200, h: 1600, alt: 'Walk-in shower in large-format grey porcelain with a marble mosaic floor and frameless glass' },
+    { image: 'pebble-floor-walk-in-shower-racine', type: 'Walk-in shower with pebble floor', town: 'Racine', category: 'showers', services: ['showers-and-bathrooms', 'tile-flooring'], featured: true, w: 1200, h: 1595, alt: 'Walk-in shower in travertine-look subway tile with a pebble mosaic floor and a lit niche' },
+    { image: 'marble-look-subway-backsplash-kenosha', type: 'Kitchen backsplash', town: 'Kenosha', category: 'backsplashes', services: ['kitchen-backsplashes'], featured: true, w: 1200, h: 711, alt: 'Grey marble-look subway tile backsplash with under-cabinet lighting' },
+    { image: 'arabesque-accent-tile-bathroom-kenosha', type: 'Bathroom with arabesque band', town: 'Kenosha', category: 'showers', services: ['showers-and-bathrooms', 'tile-flooring'], featured: true, w: 1200, h: 1600, alt: 'Bathroom with a white subway tile shower, arabesque accent band and patterned floor' },
+    { image: 'slate-feature-wall-lake-geneva', type: 'Slate feature wall', town: 'Lake Geneva', category: 'stone', services: ['natural-stone', 'fireplaces-and-feature-walls'], featured: true, w: 800, h: 1048, alt: 'Two-story slate feature wall set on the diagonal' },
+    { image: 'penny-tile-accent-bathroom-mount-pleasant', type: 'Black hex floor', town: 'Mount Pleasant', category: 'floors', services: ['tile-flooring', 'showers-and-bathrooms'], featured: true, w: 1200, h: 1600, alt: 'Matte black hexagon tile floor with a penny-tile stripe running up the shower wall' },
+    { image: 'wood-look-plank-tile-bathroom-somers', type: 'Wood-look plank bath', town: 'Somers', category: 'showers', services: ['showers-and-bathrooms', 'tile-flooring'], featured: true, w: 1200, h: 1600, alt: 'Bathroom with wood-look plank tile walls, a glass walk-in shower and a double vanity' },
+    { image: 'backlit-stone-niche-kenosha', type: 'Backlit feature niche', town: 'Kenosha', category: 'walls', services: ['fireplaces-and-feature-walls'], featured: true, w: 800, h: 1048, alt: 'Tall backlit niche with a glowing textured panel' },
+    { image: 'marble-mosaic-shower-bench-pleasant-prairie', type: 'Shower bench and niches', town: 'Pleasant Prairie', category: 'showers', services: ['showers-and-bathrooms'], featured: false, w: 1200, h: 1600, alt: 'Walk-in shower with large-format grey wall tile, a marble mosaic floor, built-in bench and recessed shelves' },
+    { image: 'white-subway-tile-bathroom-kenosha', type: 'White subway tile bath', town: 'Kenosha', category: 'showers', services: ['showers-and-bathrooms'], featured: false, w: 1200, h: 1600, alt: 'White subway tile shower with a patterned tile floor' },
   ],
 
   // Real reviews only, with permission: { quote, name: 'First L.', town, project, source }.
@@ -215,20 +225,91 @@ const site = {
       q: 'Do you work with general contractors and designers?',
       a: 'Yes. We work closely with designers and local builders as their tile installer, and we are glad to work from your drawings, selections and schedule.',
     },
+    {
+      id: 'heated',
+      q: 'Do you install heated tile floors?',
+      a: 'Yes. Electric floor heat goes in under the tile as a thin mat or cable system, run by a wall thermostat. It needs its own circuit, so we coordinate the hookup with a licensed electrician. Heated floors are most popular in bathrooms, mudrooms and basement rooms over cold slabs.',
+      confirm: 'Heated floor systems; electrician handles the circuit and hookup',
+    },
+    {
+      id: 'warranty',
+      q: 'Do you warranty your work?',
+      a: 'Yes. The warranty terms are written into your estimate, so you know what is covered before any work starts. If something we installed is not right, call us and we will come back and look at it.',
+      confirm: 'Warranty exists and its terms',
+    },
+    {
+      id: 'repair',
+      q: 'Can you fix cracked tile or failing grout?',
+      a: 'Yes, we take on small repair and regrout jobs. We can cut out and replace cracked tiles, rake out and replace worn or stained grout, and redo failed caulk joints. If you have spare tiles from the original job, save them: matching an older or discontinued tile is the hardest part of a repair.',
+    },
+    {
+      id: 'regrout-or-replace',
+      q: 'Should I regrout my shower or replace it?',
+      a: 'Regrouting is a good fix when the grout is worn, stained or cracked but the tile is solid. If tiles sound hollow or move, the wall feels soft, or there are water stains on the ceiling or wall behind the shower, water has already gotten past the tile. New grout will not fix that, and the shower needs to be opened up. We will tell you which one you are looking at.',
+    },
+    {
+      id: 'caulk',
+      q: 'Why is there caulk in the corners instead of grout?',
+      a: 'Corners and changes of plane, like where a wall meets the floor or tub, move slightly as the house heats and cools. Grout is rigid and cracks there. Tile industry guidelines call for a flexible sealant in those joints instead, color-matched to the grout so it looks the same.',
+    },
+    {
+      id: 'match',
+      q: 'Can you match my existing tile?',
+      a: 'Sometimes. If you have leftover tiles from the original install, a repair can be close to invisible. If not, we will look for the same or a close match, but older tiles are often discontinued. When a match is not possible, we can talk through options like a deliberate accent band or redoing one full wall.',
+    },
+    {
+      id: 'curbless',
+      q: 'Can my bathroom have a curbless shower?',
+      a: 'Often, yes. A curbless shower needs the floor inside the shower to sit lower than the bathroom floor so it can slope to the drain. On a wood-framed floor that usually means recessing the subfloor between the joists; on a concrete slab it means cutting and lowering the slab. We check your framing at the walkthrough and tell you what it would take.',
+    },
+    {
+      id: 'large-format',
+      q: 'Can large tiles go on my floor?',
+      a: 'Large-format tile needs a flatter floor than small tile, because a long tile cannot follow dips and humps without the edges sticking up. Most floors need some leveling first, and we include that in the estimate when it is needed. Done right, large tiles mean fewer grout lines and a calmer, more open look.',
+    },
+    {
+      id: 'grout',
+      q: 'Cement grout or epoxy grout: which is better?',
+      a: 'Both have a place. Modern cement grouts are durable and easy to repair. Epoxy and high-performance grouts resist stains and do not need sealing, which makes them a good fit for shower floors and busy kitchens, but they cost more and take longer to install. We will recommend one based on the room and how you use it.',
+    },
+    {
+      id: 'backsplash-time',
+      q: 'How long does a backsplash take to install?',
+      a: 'Most kitchen backsplashes are set on one day and grouted on the next. Detailed patterns like herringbone, mosaics or full-height slab-look tile take longer. Your kitchen stays usable the whole time; you will just want the counters cleared.',
+      confirm: 'Typical backsplash timeline (set day one, grout day two)',
+    },
+    {
+      id: 'backsplash-prep',
+      q: 'What do I need to do before my backsplash is installed?',
+      a: 'Clear the counters and take down anything hanging on the walls being tiled. We protect the counters and cabinets, remove outlet covers and handle the outlet extenders so the covers sit flush on the new tile. If outlets or lighting need to move, that is electrician work, and we plan around it.',
+    },
+    {
+      id: 'fireplace-tile',
+      q: 'Can any tile go on a fireplace surround?',
+      a: 'Not every tile. Around a firebox you need non-combustible materials and setting products rated for heat, and the clearances in the fireplace manufacturer instructions still apply. Porcelain, ceramic and most natural stone work well. We check the unit and the clearances before you pick a material.',
+    },
+    {
+      id: 'feature-lighting',
+      q: 'Can you build a lit niche or feature wall?',
+      a: 'Yes. Lit niches and accent walls are planned with the tile layout from the start, so the lighting channel, the niche and the grout lines all line up. The wiring itself is done by a licensed electrician, and we coordinate the two trades.',
+      confirm: 'Electrician handles wiring for lit niches',
+    },
+    {
+      id: 'sealing',
+      q: 'Does natural stone need to be sealed?',
+      a: 'Most natural stone, including marble, travertine and slate, is porous and should be sealed after it is installed. How often it needs resealing depends on the stone and how hard the room is used; showers and kitchen floors need it more than a fireplace wall. We will leave you with care instructions for your stone.',
+    },
+    {
+      id: 'stone-shower',
+      q: 'Is marble a good idea in a shower?',
+      a: 'It can be, as long as you go in knowing the upkeep. Marble etches from acidic cleaners and needs regular sealing. Travertine has natural holes that can hold water and soap, which makes it a poor fit for a shower floor. If you want the look without the maintenance, there are porcelain tiles that copy marble closely, and we can show you both side by side.',
+    },
   ],
   homeFaqs: ['remodel', 'cost', 'timeline', 'materials', 'waterproofing', 'licensed', 'areas', 'trade'],
 
-  // Pages not built yet in this phase. build.js generates a simple stub for
-  // each so the prototype has no broken links.
-  stubs: [
-    { path: '/services/', title: 'Services', phase: 2 },
-    { path: '/gallery/', title: 'Gallery', phase: 2 },
-    { path: '/about/', title: 'About Myles', phase: 2 },
-    { path: '/contact/', title: 'Contact', phase: 2 },
-    { path: '/service-areas/', title: 'Service Areas', phase: 3 },
-    { path: '/blog/', title: 'Blog', phase: 3 },
-    { path: '/privacy/', title: 'Privacy', phase: 3 },
-  ],
+  // Routes that are not built yet get a simple stub page from build.js so
+  // there are no broken links. Empty now that every page exists.
+  stubs: [],
 };
 
 module.exports = site;

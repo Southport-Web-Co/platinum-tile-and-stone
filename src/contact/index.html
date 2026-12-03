@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- @include partials/head.html -->
+  <title>Contact &amp; Free Estimates | Platinum Tile &amp; Stone, Kenosha WI</title>
+  <meta name="description" content="Request a free tile or remodeling estimate from Platinum Tile &amp; Stone. Call {{phone}} or send photos of your space. Serving Kenosha and Racine County.">
+  <meta property="og:title" content="Request a Free Estimate | Platinum Tile &amp; Stone">
+  <meta property="og:description" content="Call or send photos of your space for a free tile or remodeling estimate in Kenosha and Racine County.">
+</head>
+<body class="page-contact has-action-bar">
+  <!-- @include partials/header.html -->
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        {{breadcrumbs}}
+        <p class="eyebrow">Contact</p>
+        <h1 id="page-title">Request a Free Estimate</h1>
+        <p class="lead">Fill out the form, or call or text {{ownerFirstName}} directly. Photos of the space help us give you a better first answer.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Estimate form and contact details">
+      <div class="container contact-layout">
+        <!-- @include partials/estimate-form.html -->
+        <aside class="contact-info" aria-labelledby="contact-info-title">
+          <h2 id="contact-info-title" class="h3-size">Talk to us directly</h2>
+          <ul class="info-list" role="list">
+            <li><span class="info-label">Phone and text</span><a class="info-value" href="{{phoneHref}}">{{icon.phone}} {{phone}}</a></li>
+            <li><span class="info-label">Email</span><a class="info-value" href="mailto:{{email}}">{{email}}</a></li>
+          </ul>
+          <h3 class="info-heading">Hours</h3>
+          <ul class="hours-list" role="list">{{hoursList}}</ul>
+
+          <h3 class="info-heading">What happens next</h3>
+          <!-- [CONFIRM] response time, free in-home visit and written estimate -->
+          <ol class="next-steps" role="list">
+            <li><strong>We get back to you</strong> within {{responseTime}} to talk through the project.</li>
+            <li><strong>We visit your home</strong> to measure and look at the space. It's free.</li>
+            <li><strong>You get a written estimate</strong> with a clear scope and price.</li>
+          </ol>
+
+          <h3 class="info-heading">Service area</h3>
+          <p class="muted">Kenosha and Racine County, out to Lake Geneva.</p>
+          <ul class="town-links town-links-left">{{townLinks}}</ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- @include partials/sister-band.html -->
+  </main>
+  <!-- @include partials/footer.html -->
+  <script src="/js/form.js" defer></script>
+</body>
+</html>

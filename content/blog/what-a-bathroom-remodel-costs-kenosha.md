@@ -9,6 +9,8 @@ Nobody likes the answer "it depends," so here are ranges we actually see in Keno
 
 ## Rough ranges
 
+<!-- [CONFIRM] Ported from the old site. Myles must confirm these price ranges or they come out. -->
+
 **Tile-only refresh** — new floor and shower surround, existing layout and fixtures stay. This is the least disruptive option and usually runs in the low five figures.
 
 **Standard hall bath, full gut** — down to the studs, new waterproofing, tub or shower, vanity, and floor. Most of these land in the mid five figures depending on tile selection.
