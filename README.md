@@ -29,6 +29,13 @@ python3 -m http.server 4173 --directory dist
 - `docs/STRATEGY-nextjs.md`: notes ported from the old Next.js site.
 - `CONFIRM.md`: every claim Myles must approve. `CREDITS.md`: photo and font sources.
 
+## Share image
+`src/og-default.jpg` is the preview image when a link is texted or shared on Facebook. To regenerate it after changing the phone number, photo or logo, run this with the local server on port 4173:
+```bash
+node build.js && node tools/make-og-image.js
+```
+Then bump the `?v=` number on `og:image` in `src/partials/head.html`, so Facebook and Messages fetch the new image instead of their cached copy.
+
 ## Prototype mode
 `site.prototype = true` in `site.js` does three things:
 - adds `noindex`
