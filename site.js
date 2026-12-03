@@ -48,9 +48,9 @@ const site = {
 
   socials: {
     facebook: 'https://www.facebook.com/profile.php?id=100076524662418',
-    houzz: null, // [CONFIRM] profile URL
-    yelp: null, // [CONFIRM] listing URL
-    bbb: null, // [CONFIRM] profile URL
+    houzz: 'https://www.houzz.com/professionals/tile-and-stone/platinum-tile-and-stone-llc-pfvwus-pf~188823806',
+    yelp: 'https://www.yelp.com/biz/platinum-tile-and-stone-kenosha',
+    bbb: 'https://www.bbb.org/us/wi/kenosha/profile/flooring-contractors/platinum-tile-stone-llc-0694-1000046129',
     google: 'https://share.google/3uTXlNX88hJx9tUjj', // Google Business Profile
     googleReview: null, // [CONFIRM] the GBP "Ask for reviews" link (g.page/r/.../review); powers /review
   },

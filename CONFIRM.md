@@ -23,9 +23,9 @@ Google wants the name, phone and web address to match exactly everywhere. A sear
 - [ ] Add the new website address to every listing once the site is live.
 
 ## Still needed from Michael
-- [ ] **Houzz, Yelp and BBB profile URLs**. Google and Yelp blocked automated lookups, so please paste them in; they go in `site.js` under `socials`.
+- [x] **Houzz, Yelp and BBB profile URLs**: added to `site.js`.
 - [ ] **GBP "write a review" link** (GBP dashboard → Ask for reviews) for the `/review` short link. It currently opens the profile.
-- [ ] **Old site on Netlify**: at launch, redirect the old `*.netlify.app` site to `platinumtileandstone.com`, or take it down, so two copies don't compete in search.
+- [x] **Old Next.js site**: taken down.
 - [ ] **Sister company URL** once Platinum Restoration & Remediation is live. Until then its name shows without a link.
 
 ## Still needed from Myles
