@@ -5,5 +5,7 @@ All project photos are Platinum Tile & Stone's own work, taken from the business
 
 ## Fonts
 Both are self-hosted from `src/fonts/` and licensed under the SIL Open Font License 1.1.
-- **Fraunces**, by Undercase Type (variable, latin subset)
-- **Inter**, by Rasmus Andersson (variable, latin subset)
+- **Playfair Display**, by Claus Eggers Sørensen (variable, latin subset). It matches the serif on Platinum's logo and flyer.
+- **Montserrat**, by Julieta Ulanovsky (variable, latin subset). It matches the sans-serif on the flyer.
+
+Both were downloaded from Google Fonts (fonts.gstatic.com) on Dec 3, 2026.

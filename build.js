@@ -194,7 +194,6 @@ function testimonialsSection() {
   return `<section class="section" aria-labelledby="reviews-title">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Reviews</p>
         <h2 id="reviews-title">What homeowners say</h2>
       </div>
       <ul class="grid grid-3" role="list">${cards}</ul>
