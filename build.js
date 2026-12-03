@@ -79,8 +79,18 @@ const townOptions = () =>
   '<option value="Other">Other</option>';
 
 const projectTypeOptions = () =>
-  site.services.map((s) => `<option value="${esc(s.formLabel)}">${esc(s.formLabel)}</option>`).join('') +
-  '<option value="Other">Other</option>';
+  [...(site.extraProjectTypes || []), ...site.services.map((s) => s.formLabel)]
+    .map((label) => `<option value="${esc(label)}">${esc(label)}</option>`)
+    .join('') + '<option value="Other">Other</option>';
+
+const hoursList = () =>
+  (site.hours || []).map((h) => `<li><span>${esc(h.days)}</span> <span>${esc(h.label)}</span></li>`).join('');
+
+// Sister company: linked once its site is live, plain text until then.
+const sisterName = (cls = '') =>
+  site.sister.url
+    ? `<a${cls ? ` class="${cls}"` : ''} href="${esc(site.sister.url)}" rel="noopener">${esc(site.sister.name)}</a>`
+    : `<strong>${esc(site.sister.name)}</strong>`;
 
 const timelineOptions = () => site.timelines.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join('');
 
@@ -134,8 +144,10 @@ function faqItems(ids) {
 function trustBadges() {
   const items = [];
   if (site.flags.showRating && site.rating) {
+    const r = site.rating;
+    const stars = '★'.repeat(Math.round(r.value)) + '☆'.repeat(5 - Math.round(r.value));
     items.push(
-      `<li class="trust-badge trust-rating"><strong>${site.rating.value.toFixed(1)}</strong> <span class="stars" aria-hidden="true">★★★★★</span> <span>${site.rating.count} ${esc(site.rating.source)} reviews</span></li>`
+      `<li class="trust-badge trust-rating"><a href="${esc(r.url)}" rel="noopener" target="_blank"><strong>${r.value.toFixed(1)}</strong> <span class="stars" aria-hidden="true">${stars}</span> <span class="rating-count">${r.count} ${esc(r.source)} reviews</span><span class="visually-hidden"> (opens in new tab)</span></a></li>`
     );
   }
   const badge = (label, url) =>
@@ -175,13 +187,10 @@ function testimonialsSection() {
   </section>`;
 }
 
-function sisterHref() {
-  return site.sister.url ? esc(site.sister.url) : '#';
-}
-
 function footerSocials() {
   const s = site.socials;
   return [
+    ['Google', s.google],
     ['Facebook', s.facebook],
     ['Houzz', s.houzz],
     ['Yelp', s.yelp],
@@ -224,6 +233,9 @@ function businessJsonLd() {
         : { '@type': 'City', name: `${t.name}, ${t.state}` }
     ),
     sameAs,
+    openingHoursSpecification: (site.hours || [])
+      .filter((h) => h.open)
+      .map((h) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: h.dayCodes, opens: h.open, closes: h.close })),
   };
   if (site.flags.showRating && site.rating && site.flags.showReviews && site.reviews.length) {
     data.aggregateRating = { '@type': 'AggregateRating', ratingValue: site.rating.value, reviewCount: site.rating.count };
@@ -258,11 +270,14 @@ const baseTokens = {
   ownerTitle: esc(site.owner.title),
   responseTime: esc(site.responseTime),
   licenseText: esc(site.licenseText),
-  sisterName: esc(site.sister.name),
-  sisterHref: sisterHref(),
-  sisterPlaceholder: site.sister.url ? '' : ' data-placeholder',
-  builtByName: esc(site.builtBy.name),
-  builtByUrl: esc(site.builtBy.url),
+  sisterName: sisterName(),
+  sisterVisit: site.sister.url
+    ? `<a class="text-link" href="${esc(site.sister.url)}" rel="noopener">Visit ${esc(site.sister.name)} ${icon.arrow}</a>`
+    : '',
+  sisterCard: site.sister.url
+    ? `<li><a href="${esc(site.sister.url)}" rel="noopener">Water damage? ${esc(site.sister.name)} ${icon.arrow}</a></li>`
+    : '',
+  hoursList: hoursList(),
   townListText: esc(listText(wiTowns.map((t) => t.name))),
   placeholderTag: placeholderTag(),
   draftTag: draftTag(),

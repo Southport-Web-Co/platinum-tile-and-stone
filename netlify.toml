@@ -6,12 +6,12 @@
   NODE_VERSION = "22"
 
 # --- Redirects -------------------------------------------------------------
-# www -> apex: enable once the domain is bought and attached in Netlify.
-# [[redirects]]
-#   from = "https://www.platinumtileandstone.com/*"
-#   to = "https://platinumtileandstone.com/:splat"
-#   status = 301
-#   force = true
+# www -> apex. Only applies once the domain is attached to this Netlify site.
+[[redirects]]
+  from = "https://www.platinumtileandstone.com/*"
+  to = "https://platinumtileandstone.com/:splat"
+  status = 301
+  force = true
 
 # Old Next.js routes. /services, /gallery, /about, /blog, /contact and the three
 # /blog/<slug> posts keep the same paths, so only the old service anchors need mapping.
@@ -32,12 +32,14 @@
   to = "/services/fireplaces-and-feature-walls/"
   status = 301
 
-# Short link Myles can text customers. Point it at the Google review link once
-# the Google Business Profile exists (also set socials.googleReview in site.js).
+# Short link Myles can text customers. For now it opens the Google Business
+# Profile; swap in the direct "write a review" link (g.page/r/.../review) from
+# the GBP dashboard when you have it.
 [[redirects]]
   from = "/review"
-  to = "/contact/"
+  to = "https://share.google/3uTXlNX88hJx9tUjj"
   status = 302
+  force = true
 
 # --- Headers ---------------------------------------------------------------
 [[headers]]

@@ -13,6 +13,8 @@
             <li><a href="mailto:{{email}}">{{email}}</a></li>
           </ul>
           <p class="footer-licensed">{{icon.check}} {{licenseText}}</p>
+          <h2 class="footer-hours-title">Hours</h2>
+          <ul class="footer-hours">{{hoursList}}</ul>
         </div>
         <div class="footer-col">
           <h2>Services</h2>
@@ -34,12 +36,11 @@
           <ul>{{footerSocials}}</ul>
         </div>
       </div>
-      <p class="footer-sister">Sister company: <a href="{{sisterHref}}"{{sisterPlaceholder}}>{{sisterName}}</a> <!-- [CONFIRM] sister-company URL --></p>
+      <p class="footer-sister">Sister company: {{sisterName}}</p>
       <div class="footer-bottom">
         <p>&copy; {{year}} {{legalName}}. All rights reserved.</p>
         <ul>
           <li><a href="/privacy/">Privacy</a></li>
-          <li><a href="{{builtByUrl}}" rel="noopener">Site by {{builtByName}}</a></li>
         </ul>
       </div>
     </div>

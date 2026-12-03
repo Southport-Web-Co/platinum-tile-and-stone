@@ -464,3 +464,9 @@ body.has-action-bar { padding-bottom: calc(72px + env(safe-area-inset-bottom)); 
 /* 44px tap targets for inline links */
 .text-link { min-height: var(--tap); }
 .footer-col li a, .footer-col li .muted-link { min-height: var(--tap); }
+.footer-hours-title { font-family: var(--font-body); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #D8BF86; margin: var(--s-3) 0 0.5rem; }
+.footer-hours { list-style: none; padding: 0; display: grid; gap: 0.15rem; max-width: 260px; }
+.footer-hours li { display: flex; justify-content: space-between; gap: 1rem; }
+.footer-sister strong { color: #fff; font-weight: 600; }
+.trust-rating a { gap: 0.4rem; font-family: var(--font-body); font-size: 0.9375rem; color: var(--ink); }
+.trust-rating .rating-count { color: var(--ink-muted); text-decoration: underline; text-underline-offset: 0.2em; }

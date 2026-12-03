@@ -13,18 +13,25 @@ const site = {
 
   name: 'Platinum Tile & Stone',
   legalName: 'Platinum Tile & Stone LLC',
-  url: 'https://platinumtileandstone.com', // [CONFIRM] domain not bought yet
+  url: 'https://platinumtileandstone.com',
   description:
-    'Custom tile showers, backsplashes and floors in Kenosha, Racine and nearby. Locally owned. Request a free estimate from Platinum Tile & Stone.',
+    'Bathroom remodels, custom tile showers, backsplashes and floors in Kenosha, Racine and nearby. Locally owned. Request a free estimate today.',
   shortDescription:
-    'Tile and stone installation for homes in Kenosha and Racine County, from custom showers to backsplashes and floors.',
+    'Tile, stone and remodeling for homes in Kenosha and Racine County. Kitchens, bathrooms, showers, floors, backsplashes and more.',
 
   phone: '(262) 945-7568',
   phoneHref: 'tel:+12629457568',
   email: 'platinumtileandstonellc@gmail.com',
   formRecipient: 'platinumtileandstonellc@gmail.com', // [CONFIRM] set in Netlify dashboard, not in code
   responseTime: '1 business day', // [CONFIRM] typical response time
-  hours: null, // [CONFIRM] e.g. 'Mon–Fri 7am–5pm'
+  // From the Google Business Profile (Dec 2026). Keep in sync with GBP.
+  hours: [
+    { days: 'Monday–Wednesday', open: '07:00', close: '17:00', label: '7am–5pm', dayCodes: ['Monday', 'Tuesday', 'Wednesday'] },
+    { days: 'Thursday', open: '07:00', close: '19:00', label: '7am–7pm', dayCodes: ['Thursday'] },
+    { days: 'Friday', open: '07:00', close: '17:00', label: '7am–5pm', dayCodes: ['Friday'] },
+    { days: 'Saturday', open: '09:00', close: '17:00', label: '9am–5pm', dayCodes: ['Saturday'] },
+    { days: 'Sunday', label: 'Closed', dayCodes: [] },
+  ],
 
   city: 'Kenosha',
   state: 'WI',
@@ -44,40 +51,46 @@ const site = {
     houzz: null, // [CONFIRM] profile URL
     yelp: null, // [CONFIRM] listing URL
     bbb: null, // [CONFIRM] profile URL
-    googleReview: null, // set once the Google Business Profile exists; powers /review
+    google: 'https://share.google/3uTXlNX88hJx9tUjj', // Google Business Profile
+    googleReview: null, // [CONFIRM] the GBP "Ask for reviews" link (g.page/r/.../review); powers /review
   },
 
   sister: {
     name: 'Platinum Restoration & Remediation',
-    url: null, // [CONFIRM] sister-site URL
+    url: null, // not live yet: the band and footer show the name without a link until this is set
   },
-
-  builtBy: { name: 'Berea Local', url: 'https://michaelberea.com' }, // [CONFIRM] URL
 
   flags: {
     showLakeCounty: false,
-    showReviews: false, // no verified reviews collected yet
-    showRating: false, // no Google Business Profile yet
+    showReviews: false, // turn on once real reviews are in site.reviews
+    showRating: true, // real Google rating below
   },
 
-  // Service area. No street address is ever shown.
+  // Service area: the 12 towns from the old site plus Bristol from the brief.
+  // No street address is ever shown.
   towns: [
     { name: 'Kenosha', slug: 'kenosha', county: 'Kenosha County', state: 'WI' },
     { name: 'Pleasant Prairie', slug: 'pleasant-prairie', county: 'Kenosha County', state: 'WI' },
-    { name: 'Bristol', slug: 'bristol', county: 'Kenosha County', state: 'WI' },
-    { name: 'Salem Lakes', slug: 'salem-lakes', county: 'Kenosha County', state: 'WI' },
-    { name: 'Paddock Lake', slug: 'paddock-lake', county: 'Kenosha County', state: 'WI' },
     { name: 'Somers', slug: 'somers', county: 'Kenosha County', state: 'WI' },
+    { name: 'Bristol', slug: 'bristol', county: 'Kenosha County', state: 'WI' },
+    { name: 'Paddock Lake', slug: 'paddock-lake', county: 'Kenosha County', state: 'WI' },
+    { name: 'Salem Lakes', slug: 'salem-lakes', county: 'Kenosha County', state: 'WI' },
+    { name: 'Twin Lakes', slug: 'twin-lakes', county: 'Kenosha County', state: 'WI' },
     { name: 'Racine', slug: 'racine', county: 'Racine County', state: 'WI' },
+    { name: 'Mount Pleasant', slug: 'mount-pleasant', county: 'Racine County', state: 'WI' },
+    { name: 'Sturtevant', slug: 'sturtevant', county: 'Racine County', state: 'WI' },
+    { name: 'Union Grove', slug: 'union-grove', county: 'Racine County', state: 'WI' },
+    { name: 'Burlington', slug: 'burlington', county: 'Racine County', state: 'WI' },
+    { name: 'Lake Geneva', slug: 'lake-geneva', county: 'Walworth County', state: 'WI' },
     { name: 'Lake County, IL', slug: 'lake-county-il', county: 'Lake County', state: 'IL', flag: 'showLakeCounty' },
   ],
 
   services: [
     {
-      name: 'Showers & Bathrooms',
+      name: 'Bathroom Remodels & Showers',
       slug: 'showers-and-bathrooms',
       formLabel: 'Shower / bathroom',
-      blurb: 'Custom tile showers, curbless walk-ins, niches, benches, tub surrounds and bathroom floors.',
+      blurb: 'Full bathroom remodels and custom tile showers, from curbless walk-ins to niches, benches and tub surrounds.',
       image: 'marble-mosaic-shower-bench-pleasant-prairie',
       alt: 'Walk-in shower with large-format grey wall tile, a marble mosaic floor, built-in bench and recessed shelves',
     },
@@ -93,10 +106,9 @@ const site = {
       name: 'Tile Flooring',
       slug: 'tile-flooring',
       formLabel: 'Flooring',
-      blurb: 'Porcelain, ceramic and large-format floors, set flat on a properly prepared base.',
+      blurb: 'Porcelain, ceramic, large-format and heated tile floors, set flat on a properly prepared base.',
       image: 'penny-tile-accent-bathroom-mount-pleasant',
       alt: 'Bathroom with a matte black hexagon tile floor and a white tile shower with a penny-tile stripe',
-      confirm: 'Heated floor systems offered?',
     },
     {
       name: 'Fireplaces & Feature Walls',
@@ -123,9 +135,11 @@ const site = {
       image: 'white-subway-tile-bathroom-kenosha',
       alt: 'White subway tile shower with a patterned tile floor',
       placeholder: true, // no repair photo yet
-      confirm: 'Does Myles want small repair and regrout jobs?',
     },
   ],
+
+  // Extra project-type options in the estimate forms (on top of the services).
+  extraProjectTypes: ['Full bathroom remodel', 'Kitchen remodel'],
 
   timelines: ['As soon as possible', 'Within 1–3 months', '3–6 months', 'Just planning / getting prices'],
 
@@ -145,7 +159,8 @@ const site = {
   // Real reviews only, with permission: { quote, name: 'First L.', town, project, source }.
   // Never write or edit review text beyond trimming for length.
   reviews: [],
-  rating: null, // { value: 5.0, count: 12, source: 'Google' } only from real data
+  // Real Google rating from the Business Profile (checked Dec 3, 2026). Update the count as it grows.
+  rating: { value: 5.0, count: 17, source: 'Google', url: 'https://share.google/3uTXlNX88hJx9tUjj' },
 
   // FAQ bank. Homepage uses the ids in homeFaqs; service pages pull by tag later.
   faqs: [
@@ -188,7 +203,12 @@ const site = {
     {
       id: 'areas',
       q: 'What areas do you serve?',
-      a: 'We work throughout Kenosha and Racine County, including {{townListText}}. If you are just outside that area, call us and ask.',
+      a: 'We work throughout Kenosha and Racine County and out to Lake Geneva, including {{townListText}}. If you are just outside that area, call us and ask.',
+    },
+    {
+      id: 'remodel',
+      q: 'Do you do full bathroom and kitchen remodels, or just tile?',
+      a: 'Both. We take on full bathroom and kitchen remodels as well as tile-only projects like a new shower, backsplash or floor. Either way, Myles is on the job from the first walkthrough to the final cleanup.',
     },
     {
       id: 'trade',
@@ -196,7 +216,7 @@ const site = {
       a: 'Yes. We work closely with designers and local builders as their tile installer, and we are glad to work from your drawings, selections and schedule.',
     },
   ],
-  homeFaqs: ['cost', 'timeline', 'materials', 'demo', 'waterproofing', 'licensed', 'areas', 'trade'],
+  homeFaqs: ['remodel', 'cost', 'timeline', 'materials', 'waterproofing', 'licensed', 'areas', 'trade'],
 
   // Pages not built yet in this phase. build.js generates a simple stub for
   // each so the prototype has no broken links.
