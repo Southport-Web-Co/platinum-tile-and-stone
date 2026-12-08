@@ -49,12 +49,8 @@
 .header-inner { display: flex; align-items: center; gap: var(--s-2); min-height: var(--header-h); }
 .logo { display: inline-flex; align-items: center; gap: 0.65rem; color: var(--ink); text-decoration: none; margin-right: auto; min-height: var(--tap); }
 .logo:hover { color: var(--ink); }
-.logo-mark {
-  display: grid; place-items: center; flex: none;
-  width: 44px; height: 44px; border-radius: 50%;
-  border: 1.5px solid currentColor; color: currentColor;
-  font: 700 1.75rem/1 var(--font-head); padding-top: 1px;
-}
+.logo-mark { display: block; flex: none; width: 56px; height: 56px; }
+.logo-light { display: none; }
 .logo-text { display: flex; flex-direction: column; font-family: var(--font-head); font-weight: 500; font-size: 1.125rem; line-height: 1.1; }
 .logo-text small { font-family: var(--font-head); font-size: 1.125rem; font-weight: 500; color: inherit; margin-top: 1px; }
 
@@ -160,6 +156,8 @@ body.menu-open { overflow: hidden; }
   .page-home .site-header:not(.is-scrolled):not(.menu-is-open) .logo,
   .page-home .site-header:not(.is-scrolled):not(.menu-is-open) .header-phone { color: #fff; }
   .page-home .site-header:not(.is-scrolled):not(.menu-is-open) .logo-text small { color: #fff; }
+  .page-home .site-header:not(.is-scrolled):not(.menu-is-open) .logo-dark { display: none; }
+  .page-home .site-header:not(.is-scrolled):not(.menu-is-open) .logo-light { display: block; }
   .page-home .site-header:not(.is-scrolled):not(.menu-is-open) .nav-list > li > a:hover { color: #E6CF9C; }
 }
 
@@ -415,6 +413,7 @@ fieldset.field { border: 0; padding: 0; }
 @media (min-width: 640px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) { .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: var(--s-4); } }
 .site-footer .logo { color: #fff; margin-bottom: var(--s-2); }
+.footer-logo img { display: block; width: 128px; height: 128px; }
 .site-footer .logo-text small { color: #fff; }
 .footer-desc { color: #B9B5AC; max-width: 34ch; }
 .footer-contact { list-style: none; padding: 0; margin-top: var(--s-3); display: grid; gap: 0.25rem; }

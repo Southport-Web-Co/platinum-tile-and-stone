@@ -8,7 +8,7 @@
 // Needs Google Chrome (macOS path below) and the dev server on :4173
 // (python3 -m http.server 4173 --directory dist). It writes a temporary page
 // into dist/, screenshots it with headless Chrome, and converts it to JPEG
-// with macOS `sips`. Swap PHOTO or add the real logo here when it arrives.
+// with macOS `sips`. The logo is src/img/logo-black-600.png.
 // ---------------------------------------------------------------------------
 const fs = require('fs');
 const path = require('path');
@@ -27,11 +27,8 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
   .card { display: grid; grid-template-columns: 500px 1fr; width: 1200px; height: 630px; }
   .photo { background: url('/img/${PHOTO}') center 58% / cover no-repeat; }
   .panel { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 0 72px; border-left: 6px solid #B8954A; }
-  .mark { display: grid; place-items: center; width: 84px; height: 84px; border: 2px solid #16181D; border-radius: 50%;
-          font: 700 54px/1 'Playfair Display', Georgia, serif; color: #16181D; padding-top: 2px; margin-bottom: 30px; }
-  h1 { font: 500 76px/1.02 'Playfair Display', Georgia, serif; letter-spacing: -0.01em; color: #16181D; margin: 0; }
-  h1 span { display: block; }
-  .rule { width: 150px; height: 9px; margin: 30px 0 26px;
+  .logo { display: block; width: 250px; height: 250px; margin: 0 0 6px -14px; }
+  .rule { width: 150px; height: 9px; margin: 4px 0 26px;
           background: linear-gradient(#B8954A, #B8954A) left center / calc(100% - 7px) 2px no-repeat,
                       radial-gradient(circle, #B8954A 4px, transparent 4.5px) right center / 9px 9px no-repeat; }
   .tag { font: 500 27px/1.35 'Montserrat', sans-serif; color: #3B3F46; margin: 0; max-width: none; }
@@ -41,8 +38,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
 <div class="card">
   <div class="photo"></div>
   <div class="panel">
-    <div class="mark">P</div>
-    <h1><span>Platinum</span><span>Tile &amp; Stone</span></h1>
+    <img class="logo" src="/img/logo-black-600.png" alt="">
     <div class="rule"></div>
     <p class="tag">Custom tile, showers &amp; bathroom remodels</p>
     <p class="meta">Kenosha &amp; Racine County</p>

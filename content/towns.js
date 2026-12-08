@@ -86,7 +86,7 @@ module.exports = {
       },
       {
         q: 'Do you work on homes with a well or septic system?',
-        a: 'Yes. Tile work is the same either way. If your project moves plumbing, we coordinate with a plumber who knows how to work with your system.',
+        a: 'Yes. Tile work is the same either way. If your project moves plumbing, our remodel team handles it and works with your system.',
       },
       {
         q: 'Can you convert our tub to a walk-in shower?',

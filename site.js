@@ -23,7 +23,7 @@ const site = {
   phoneHref: 'tel:+12629457568',
   email: 'platinumtileandstonellc@gmail.com',
   formRecipient: 'platinumtileandstonellc@gmail.com', // [CONFIRM] set in Netlify dashboard, not in code
-  responseTime: '1 business day', // [CONFIRM] typical response time
+  responseTime: '1–3 business days', // Myles, Dec 2026: larger designer/PM jobs are case by case
   // From the Google Business Profile (Dec 2026). Keep in sync with GBP.
   hours: [
     { days: 'Monday–Wednesday', open: '07:00', close: '17:00', label: '7am–5pm', dayCodes: ['Monday', 'Tuesday', 'Wednesday'] },
@@ -36,8 +36,8 @@ const site = {
   city: 'Kenosha',
   state: 'WI',
 
-  licenseText: 'Licensed & insured', // [CONFIRM] exact wording
-  microTrust: ['Locally owned', 'Licensed & insured', 'Free in-home estimates'], // [CONFIRM] each
+  licenseText: 'Fully insured & bonded', // Myles, Dec 2026. Not "licensed": he didn't say
+  microTrust: ['Locally owned', 'Insured & bonded', 'Free in-home estimates'], // [CONFIRM] locally owned, free in-home
 
   owner: {
     name: 'Myles Pestka',
@@ -62,7 +62,7 @@ const site = {
 
   flags: {
     showLakeCounty: false,
-    showReviews: false, // turn on once real reviews are in site.reviews
+    showReviews: true,
     showRating: true, // real Google rating below
   },
 
@@ -168,7 +168,15 @@ const site = {
 
   // Real reviews only, with permission: { quote, name: 'First L.', town, project, source }.
   // Never write or edit review text beyond trimming for length.
-  reviews: [],
+  // From Google (Dec 8, 2026). Myles OK'd quoting them; Michael B. offered his own.
+  reviews: [
+    { quote: 'Myles did an excellent job installing mosaic marble tile on our bathroom floor. He was friendly, professional and efficient, and the finished floor looks fantastic. The layout is clean and the details are spot on.', name: 'Michael B.', project: 'Marble mosaic bathroom floor', source: 'Google' },
+    { quote: 'We hired Myles for a custom 3D backsplash and floor tile installation, and his execution of the intricate layout was completely flawless. He was very transparent and fair in pricing with no hidden fees, and he clearly takes his time and does it right.', name: 'Eddie', project: '3D backsplash and tile floor', source: 'Google' },
+    { quote: 'Myles did such an incredible job on my shower tile and flooring. Was respectful, punctual, great price, and very easy to communicate with! I will always refer him time and time again.', name: 'Rachael M.', project: 'Shower tile and flooring', source: 'Google' },
+    { quote: 'Excellent job! Remodeled two of my bathrooms and they did a beautiful job of tiling. I highly recommend them and I would use them again.', name: 'Donna R.', project: 'Two bathroom remodels', source: 'Google' },
+    { quote: 'His attention to detail is amazing and takes the time to make sure everything is done right and to the homeowners expectations.', name: 'Jo-onyx H.', project: 'Tile at home and a rental unit', source: 'Google' },
+    { quote: 'Myles was awesome to work with! He was extremely patient on us selecting styles and the work was done promptly and was exactly what we had in mind. Would absolutely recommend him!', name: 'Adam Y.', project: 'Tile project', source: 'Google' },
+  ],
   // Real Google rating from the Business Profile (checked Dec 3, 2026). Update the count as it grows.
   rating: { value: 5.0, count: 17, source: 'Google', url: 'https://share.google/3uTXlNX88hJx9tUjj' },
 
@@ -206,9 +214,8 @@ const site = {
     },
     {
       id: 'licensed',
-      q: 'Are you licensed and insured?',
-      a: 'Yes. Platinum Tile & Stone LLC is licensed and insured, and we can provide proof of insurance before work starts.',
-      confirm: 'License and insurance details and wording',
+      q: 'Are you insured?',
+      a: 'Yes. Platinum Tile & Stone LLC is fully insured and bonded. On request we provide proof of insurance, and a certificate of insurance (COI) that can name your general contractor, designer or other contractors on the job.',
     },
     {
       id: 'areas',
@@ -228,14 +235,12 @@ const site = {
     {
       id: 'heated',
       q: 'Do you install heated tile floors?',
-      a: 'Yes. Electric floor heat goes in under the tile as a thin mat or cable system, run by a wall thermostat. It needs its own circuit, so we coordinate the hookup with a licensed electrician. Heated floors are most popular in bathrooms, mudrooms and basement rooms over cold slabs.',
-      confirm: 'Heated floor systems; electrician handles the circuit and hookup',
-    },
+      a: 'Yes. Electric floor heat goes in under the tile as a thin mat or cable system, run by a wall thermostat. It needs its own circuit, and our remodel team handles that hookup as part of the job. Heated floors are most popular in bathrooms, mudrooms and basement rooms over cold slabs.',
+          },
     {
       id: 'warranty',
       q: 'Do you warranty your work?',
-      a: 'Yes. The warranty terms are written into your estimate, so you know what is covered before any work starts. If something we installed is not right, call us and we will come back and look at it.',
-      confirm: 'Warranty exists and its terms',
+      a: 'Yes. All of our installation and coating work carries a one-year warranty. We also like to use brands that back their own products with lifetime warranties. If something we installed is not right, call us and we will come back and look at it.',
     },
     {
       id: 'repair',
@@ -291,8 +296,7 @@ const site = {
     {
       id: 'feature-lighting',
       q: 'Can you build a lit niche or feature wall?',
-      a: 'Yes. Lit niches and accent walls are planned with the tile layout from the start, so the lighting channel, the niche and the grout lines all line up. The wiring itself is done by a licensed electrician, and we coordinate the two trades.',
-      confirm: 'Electrician handles wiring for lit niches',
+      a: 'Yes. Lit niches and accent walls are planned with the tile layout from the start, so the lighting channel, the niche and the grout lines all line up. Our remodel team handles the wiring, so the tile and the lighting are planned and built together.',
     },
     {
       id: 'sealing',

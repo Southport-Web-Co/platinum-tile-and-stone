@@ -26,9 +26,9 @@ module.exports = [
       'A flood test of the shower pan before any tile is set',
       'Niches, benches and shelves framed, waterproofed and lined up with the tile layout',
       'Tile set, grouted, caulked at the corners and sealed where the material needs it',
-      'For full remodels: coordinating plumbing, electrical, vanity and fixture work so the project runs on one schedule',
+      'For full remodels: plumbing, electrical, vanity and fixture work by our own remodel team, so the project runs on one schedule',
     ],
-    includedConfirm: 'Waterproofing system, flood test on every pan, and how plumbing/electrical/vanity work is handled on full remodels',
+    includedConfirm: 'Waterproofing system and flood test on every pan',
     optionsIntro:
       'Every bathroom starts with how you use it. These are the choices we talk through most often.',
     options: [
@@ -141,7 +141,7 @@ module.exports = [
       'Tile set with full coverage, grouted, and transitions to other flooring',
       'Movement joints at the edges, so the floor can expand and contract with the seasons',
     ],
-    includedConfirm: 'Heated floor systems and electrician coordination; uncoupling membrane use',
+    includedConfirm: 'Uncoupling membrane use',
     optionsIntro: 'Most floor decisions come down to size, finish and where the floor is.',
     options: [
       {
@@ -194,10 +194,10 @@ module.exports = [
       'Backer board or prep for heat and weight, depending on the material',
       'A layout centered on the firebox or the wall, so the edges balance',
       'Mitered or trimmed edges and corners',
-      'Lit niches and shelves planned with the tile, with wiring by a licensed electrician',
+      'Lit niches and shelves planned with the tile, with the wiring done by our remodel team',
       'Grout, sealing and cleanup',
     ],
-    includedConfirm: 'Electrician handles wiring for lit niches; mitered corners offered',
+    includedConfirm: 'Mitered corners offered',
     optionsIntro: 'A feature wall can be quiet or dramatic. These are the directions we see most.',
     options: [
       {

@@ -11,6 +11,13 @@ Draft claims on the prototype are marked `<!-- [CONFIRM] -->` in the HTML or `//
 - [x] **Crew**: owner-operated. Myles is at every job, with a small crew when needed.
 - [x] **Hours**: taken from the Google Business Profile. Mon–Wed and Fri 7am–5pm, Thu 7am–7pm, Sat 9am–5pm, Sun closed.
 - [x] **Google rating**: 5.0 from 17 Google reviews (checked Dec 3, 2026), shown in the trust strip and linked to the profile.
+- [x] **Reviews**: Myles OK'd quoting Google reviews (Dec 8, 2026). Six are on the site: three on Home, all six on About. Names are shortened to first name and last initial.
+- [x] **No veteran mention**: Myles prefers it not be on the site. It isn't anywhere, and should stay off.
+- [x] **Response time**: 1–3 business days. Larger jobs with designers or project managers are case by case; the contact page says so.
+- [x] **Insurance**: "Fully insured & bonded." Proof of insurance (POI) on request, and a COI that can name outside contractors, designers or GCs. The site no longer says "licensed," because he didn't. Add it back only if he confirms a license.
+- [x] **Warranty**: one year on all installation and coatings. He also favors brands with lifetime product warranties. On the Natural Stone FAQ and the About credentials.
+- [x] **Full remodels**: his own team handles all remodel and construction work, plumbing and electrical included, in Wisconsin and Illinois. The heated-floor and lit-niche copy now says "our remodel team" instead of "a licensed electrician."
+- [x] **Logo**: the real logo (Logo_Black.png and Logo_White.png in the repo root) is in the header, footer, favicon, Apple touch icon and share image.
 
 ## Listings cleanup (off-site)
 Google wants the name, phone and web address to match exactly everywhere. A search on Dec 3, 2026 found:
@@ -31,24 +38,18 @@ Google wants the name, phone and web address to match exactly everywhere. A sear
 ## Still needed from Myles
 - [ ] **Process claims**: which waterproofing system he uses (e.g. Schluter KERDI or RedGard), whether he flood-tests every pan for 24 hours, and whether he does a dry-lay walkthrough before setting. These appear in the value cards, the process steps and two FAQs.
 - [ ] **Value cards**: confirm floor protection, dust control, daily cleanup and written estimates.
-- [ ] **Response time**: "1 business day" is assumed on the CTA and `/thanks/`.
-- [ ] **License and insurance wording**, and whether a certificate of insurance can be shared.
-- [ ] **Micro-trust line**: "Locally owned · Licensed & insured · Free in-home estimates".
-- [ ] **FAQ answers**: price ranges (only if he wants them public), typical timelines, customer-supplied tile, demolition and disposal, and warranty terms.
+- [ ] **Micro-trust line**: "Locally owned" and "Free in-home estimates". He gave the turnaround but didn't say whether estimates are always free, in-home and written.
+- [ ] **FAQ answers**: price ranges (only if he wants them public), typical timelines, customer-supplied tile, and demolition and disposal.
 - [ ] **Owner story**: answers to the five prompts in the brief. The current story is a draft in his voice.
 - [ ] **Photos**:
   - town and project type for each featured photo
   - originals of the three flyer shots: the freestanding tub, the herringbone shower and the log-cabin bath
   - a repair or regrout photo
   - a 4:5 portrait of Myles
-- [ ] **Logo file**: transparent SVG or large PNG. The header uses a placeholder wordmark.
-- [ ] **Reviews**: 3–6 real reviews with permission. The Google reviews are a good source. Add them to `site.reviews` and set `flags.showReviews = true`.
 - [ ] **Flyer services**: does "Custom Solutions" (backlit niches, feature details) need its own name on the site?
 
 ## New pages: claims to confirm with Myles
 These came with the service, town, about, contact and blog pages. Each is marked `<!-- [CONFIRM] -->` in the built HTML.
-- [ ] **Full remodels**: how plumbing, electrical, vanity and fixture work is handled. The copy says we "coordinate" those trades so the project runs on one schedule.
-- [ ] **Electrician**: a licensed electrician connects heated floors and wires lit niches, and we coordinate. Confirm that's how he works.
 - [ ] **Installation methods** on the service pages:
   - uncoupling membranes under floors
   - testing floor heat before tile goes on
@@ -56,11 +57,9 @@ These came with the service, town, about, contact and blog pages. Each is marked
   - white mortar under light marble
   - sealing stone before grouting
 - [ ] **Backsplash timeline**: "set on one day, grouted the next."
-- [ ] **Warranty**: the FAQ says terms are written into every estimate. Delete the FAQ if there's no warranty.
 - [ ] **Free in-home visit and written estimate**: stated on the contact page and in the estimate section on every service and town page.
 - [ ] **About page credentials**:
   - Wisconsin LLC based in Kenosha
-  - proof of insurance available before work starts
   - BBB listing (whether it's accredited or just listed)
 - [ ] **About page story**: a draft in his voice, about 330 words. It should be replaced with his answers to the five owner-story prompts.
 - [ ] **Town pages**: read each one for anything that doesn't match his experience. They describe local housing and the projects that come up there, and use phrases like "one of our most common projects."

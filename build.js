@@ -24,7 +24,6 @@ const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const confirm = (note) => (note ? `<!-- [CONFIRM] ${note} -->` : '');
 const placeholderTag = () => (site.prototype ? '<span class="ph-tag" aria-hidden="true">Placeholder</span>' : '');
-const draftTag = () => (site.prototype ? '<span class="ph-tag inline-tag" aria-hidden="true">Draft copy</span>' : '');
 
 const towns = site.towns.filter((t) => !t.flag || site.flags[t.flag]);
 const wiTowns = towns.filter((t) => t.state === 'WI');
@@ -174,30 +173,30 @@ function trustBadges() {
   items.push(badge('Houzz', site.socials.houzz));
   items.push(badge('BBB', site.socials.bbb));
   items.push(badge('Yelp', site.socials.yelp));
-  items.push(`<li class="trust-badge trust-licensed">${icon.check} ${esc(site.licenseText)} ${confirm('License/insurance wording')}</li>`);
+  items.push(`<li class="trust-badge trust-licensed">${icon.check} ${esc(site.licenseText)}</li>`);
   return items.join('\n        ');
 }
 
-function testimonialsSection() {
+function testimonialsSection(limit = 3, moreLink = true) {
   if (!site.flags.showReviews || !site.reviews.length) {
     return '<!-- Testimonials hidden: showReviews is false or site.reviews is empty. Add real reviews in site.js. -->';
   }
   const cards = site.reviews
-    .slice(0, 3)
+    .slice(0, limit)
     .map(
       (r) => `<li class="card testimonial">
           <blockquote><p>“${esc(r.quote)}”</p></blockquote>
-          <p class="testimonial-meta"><strong>${esc(r.name)}</strong><br>${esc(r.town)} · ${esc(r.project)}</p>
+          <p class="testimonial-meta"><strong>${esc(r.name)}</strong><br>${[r.project, r.town, r.source && r.source + ' review'].filter(Boolean).map(esc).join(' · ')}</p>
         </li>`
     )
     .join('');
+  const more = moreLink ? `\n      <p class="section-foot"><a class="text-link" href="/about/#reviews">Read more reviews ${icon.arrow}</a></p>` : '';
   return `<section class="section" aria-labelledby="reviews-title">
     <div class="container">
       <div class="section-head">
         <h2 id="reviews-title">What homeowners say</h2>
       </div>
-      <ul class="grid grid-3" role="list">${cards}</ul>
-      <p class="section-foot"><a class="text-link" href="/about/#reviews">Read more reviews ${icon.arrow}</a></p>
+      <ul class="grid grid-3" role="list">${cards}</ul>${more}
     </div>
   </section>`;
 }
@@ -221,7 +220,7 @@ function footerSocials() {
 
 function microTrust() {
   return (
-    site.microTrust.map((m) => `<li>${esc(m)}</li>`).join('') + confirm('Each micro-trust claim: ' + site.microTrust.join(' / '))
+    site.microTrust.map((m) => `<li>${esc(m)}</li>`).join('') + confirm('Locally owned; free in-home estimates')
   );
 }
 
@@ -239,7 +238,7 @@ function businessJsonLd() {
     telephone: site.phoneHref.replace('tel:', ''),
     email: site.email,
     image: site.url + '/og-default.jpg',
-    logo: site.url + '/apple-touch-icon.png',
+    logo: site.url + '/img/logo-black-600.png',
     description: site.description,
     founder: { '@type': 'Person', name: site.owner.name },
     areaServed: areaServed(),
@@ -449,7 +448,6 @@ const baseTokens = {
   hoursList: hoursList(),
   townListText: esc(listText(wiTowns.map((t) => t.name))),
   placeholderTag: placeholderTag(),
-  draftTag: draftTag(),
   robotsMeta: site.prototype ? '<meta name="robots" content="noindex, nofollow">' : '',
   city: esc(site.city),
   state: esc(site.state),
@@ -477,6 +475,7 @@ const baseTokens = {
   businessJsonLd: businessJsonLd(),
   trustBadges: trustBadges(),
   testimonialsSection: testimonialsSection(),
+  testimonialsAll: testimonialsSection(6, false),
   footerSocials: footerSocials(),
   microTrust: microTrust(),
   ownerPortrait: site.owner.photo
