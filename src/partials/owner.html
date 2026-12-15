@@ -1,8 +1,6 @@
 <section class="section" aria-labelledby="owner-title">
-    <div class="container owner">
-      <div class="owner-portrait">
-        {{ownerPortrait}}
-      </div>
+    <div class="container owner{{ownerClass}}">
+        {{ownerPortraitBlock}}
       <div class="owner-copy">
         <p class="eyebrow">Meet the owner</p>
         <h2 id="owner-title">When you call Platinum, you get {{ownerFirstName}}.</h2>
@@ -12,7 +10,7 @@
           <p>Most of what makes a shower last happens before the first tile goes on: a flat wall, a pan that slopes to the drain, waterproofing that's tested before it's covered. That's where I spend my time.</p>
           <p>I keep the job site clean, I show up when I say I will, and I'm at every job myself, with a small crew when the project calls for it, from the first walkthrough to the last grout line.</p>
         </blockquote>
-        <p class="signoff">— {{ownerName}}<span>{{ownerTitle}}, {{name}}</span></p>
+        <div class="signoff-row">{{ownerAvatar}}<p class="signoff">— {{ownerName}}<span>{{ownerTitle}}, {{name}}</span></p></div>
         <a class="text-link" href="/about/">Our story {{icon.arrow}}</a>
       </div>
     </div>

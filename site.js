@@ -47,7 +47,8 @@ const site = {
     name: 'Myles Pestka',
     firstName: 'Myles',
     title: 'Owner',
-    photo: null, // e.g. 'img/myles-pestka-800w.webp' (4:5 portrait) once provided
+    photo: null, // e.g. 'img/myles-pestka-800w.webp' (4:5 portrait, ~900x1100) once provided
+    avatar: 'img/myles-pestka-avatar.webp', // small round photo by the signoff (source is only 226px)
   },
 
   socials: {

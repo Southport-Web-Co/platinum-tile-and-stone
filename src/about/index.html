@@ -20,10 +20,8 @@
     </section>
 
     <section class="section section-alt" aria-labelledby="story-title">
-      <div class="container owner">
-        <div class="owner-portrait">
-          {{ownerPortrait}}
-        </div>
+      <div class="container owner{{ownerClass}}">
+        {{ownerPortraitBlock}}
         <div class="owner-copy prose-block">
           <p class="eyebrow">Our story</p>
           <h2 id="story-title">Tile done the way I'd want it in my own house</h2>
@@ -33,7 +31,7 @@
           <p>The other half of the job is how it feels to have us in your home. You're living there while we work. So floors get protected, dust stays contained, and the site is cleaned up at the end of the day. When I say I'll be there, I'm there, and if something behind the wall changes the plan, you hear about it from me before it changes the price.</p>
           <p>I'm at every job myself, with a small crew when the project calls for it. That means the person who gave you the estimate is the person building your shower, and the person you call if you ever have a question about it.</p>
           <p>We work all over Kenosha and Racine County and out to Lake Geneva, with homeowners and with the designers and builders who bring us in on their projects. If you're planning something, I'd be glad to come take a look.</p>
-          <p class="signoff">— {{ownerName}}<span>{{ownerTitle}}, {{name}}</span></p>
+          <div class="signoff-row">{{ownerAvatar}}<p class="signoff">— {{ownerName}}<span>{{ownerTitle}}, {{name}}</span></p></div>
         </div>
       </div>
     </section>

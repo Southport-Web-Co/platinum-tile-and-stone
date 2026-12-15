@@ -486,9 +486,14 @@ const baseTokens = {
   testimonialsAll: testimonialsSection(6, false),
   footerSocials: footerSocials(),
   microTrust: microTrust(),
-  ownerPortrait: site.owner.photo
-    ? `<img src="/${site.owner.photo}" width="800" height="1000" alt="${esc(site.owner.name)}, owner of ${esc(site.name)}" loading="lazy">`
-    : `<div class="portrait-placeholder" data-placeholder role="img" aria-label="Portrait of ${esc(site.owner.name)} coming soon"><span>MP</span>${placeholderTag()}</div>`,
+  // The big portrait column only shows once a real 4:5 photo is in site.owner.photo.
+  ownerPortraitBlock: site.owner.photo
+    ? `<div class="owner-portrait"><img src="/${site.owner.photo}" width="800" height="1000" alt="${esc(site.owner.name)}, owner of ${esc(site.name)}" loading="lazy"></div>`
+    : '',
+  ownerClass: site.owner.photo ? '' : ' owner-solo',
+  ownerAvatar: site.owner.avatar
+    ? `<img class="signoff-avatar" src="/${site.owner.avatar}" width="104" height="104" alt="${esc(site.owner.name)}" loading="lazy">`
+    : '',
   'icon.phone': icon.phone,
   'icon.arrow': icon.arrow,
   'icon.layers': icon.layers,
