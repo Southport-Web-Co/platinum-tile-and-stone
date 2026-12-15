@@ -9,7 +9,7 @@
 const site = {
   // Prototype mode: adds noindex, blocks robots, and shows "Placeholder" tags.
   // Set to false at launch.
-  prototype: true,
+  prototype: false,
 
   name: 'Platinum Tile & Stone',
   legalName: 'Platinum Tile & Stone LLC',
