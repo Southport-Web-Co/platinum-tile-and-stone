@@ -11,6 +11,10 @@ const site = {
   // Set to false at launch.
   prototype: false,
 
+  // Cloudflare Web Analytics (free, no cookies). Paste the token from
+  // Cloudflare → Analytics & Logs → Web Analytics → the site's JS snippet.
+  analytics: { cloudflareToken: 'e5545a6fcca24ef28abea0076ef92ae2' },
+
   name: 'Platinum Tile & Stone',
   legalName: 'Platinum Tile & Stone LLC',
   url: 'https://platinumtileandstone.com',

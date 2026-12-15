@@ -449,6 +449,14 @@ const baseTokens = {
   townListText: esc(listText(wiTowns.map((t) => t.name))),
   placeholderTag: placeholderTag(),
   robotsMeta: site.prototype ? '<meta name="robots" content="noindex, nofollow">' : '',
+  analyticsScript:
+    site.analytics && site.analytics.cloudflareToken && !site.prototype
+      ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token: site.analytics.cloudflareToken })}'></script>`
+      : '',
+  privacyAnalytics:
+    site.analytics && site.analytics.cloudflareToken
+      ? 'This site does not use advertising cookies. We use Cloudflare Web Analytics to count visits and see which pages are popular. It does not set cookies, does not track you across other sites, and does not collect personal information.'
+      : 'This site does not use advertising cookies or third-party tracking. If we add basic, privacy-friendly visitor statistics in the future, we will update this page.',
   city: esc(site.city),
   state: esc(site.state),
   houzzUrl: esc(site.socials.houzz || '#'),
